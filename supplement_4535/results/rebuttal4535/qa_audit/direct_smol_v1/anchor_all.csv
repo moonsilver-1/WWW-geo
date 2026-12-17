@@ -1,0 +1,11 @@
+method,control,n,hits,baseline,wins,losses,delta_pp,lo_pp,hi_pp
+anchor_retainRef_1,anchor_contextciteRef_1,1000,924,925,0,1,-0.1,-0.3,0.0
+anchor_retainRef_1,retainRef_1,1000,924,915,15,6,0.8999999999999999,0.0,1.7999999999999998
+anchor_retainRef_1,contextciteRef_1,1000,924,915,15,6,0.8999999999999999,0.0,1.7999999999999998
+retainRef_1,contextciteRef_1,1000,915,915,10,10,0.0,-0.8999999999999999,0.8999999999999999
+retain_1,contextcite_1,1000,913,912,11,10,0.1,-0.8,1.0
+anchor_retainRef_2,anchor_contextciteRef_2,1000,940,933,13,6,0.7000000000000001,-0.1,1.6
+anchor_retainRef_2,retainRef_2,1000,940,937,4,1,0.3,-0.1,0.8
+anchor_retainRef_2,contextciteRef_2,1000,940,932,14,6,0.8,-0.1,1.7000000000000002
+retainRef_2,contextciteRef_2,1000,937,932,14,9,0.5,-0.4,1.4000000000000001
+retain_2,contextcite_2,1000,938,933,15,10,0.5,-0.5,1.5

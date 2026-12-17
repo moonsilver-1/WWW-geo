@@ -1,0 +1,11 @@
+model,method,n,hit1,hit2,anchor1,anchor2,only_anchor1,only_anchor2,loss,win,loss_refusal,loss_image,loss_anchor,loss_before,loss_exact,loss_aliashit,win_image,added_image,at_risk_image,at_risk_before
+smolvlm2_22b,contextcite,220,153,161,177,190,140,155,28,36,11,16,22,11,0,0,3,62,45,77
+smolvlm2_22b,additive,220,152,161,176,190,139,154,29,38,10,15,24,13,0,0,2,56,41,73
+smolvlm2_22b,pairwise,220,128,137,148,169,119,131,24,33,9,15,20,7,0,0,8,66,41,68
+smolvlm2_22b,kernelshap,220,147,165,170,190,135,158,25,43,9,15,21,12,0,0,2,57,45,69
+smolvlm2_22b,random,220,66,86,47,82,36,63,20,40,3,7,8,10,0,0,5,44,14,39
+qwen3vl8b,contextcite,268,202,189,184,193,171,181,26,13,24,7,8,9,24,0,4,73,60,98
+qwen3vl8b,additive,268,202,191,184,194,171,182,26,15,24,7,8,9,24,0,5,71,58,97
+qwen3vl8b,pairwise,268,150,138,144,159,135,133,30,18,23,2,18,13,23,0,1,47,27,69
+qwen3vl8b,kernelshap,268,201,196,183,202,169,188,24,19,23,4,7,12,23,0,4,60,49,96
+qwen3vl8b,random,268,71,100,55,96,53,92,12,41,12,3,1,7,12,0,0,50,13,39

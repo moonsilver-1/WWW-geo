@@ -1,0 +1,13 @@
+method,control,n,form_present,hits,baseline,wins,losses,gain_pp,lo,hi,em,control_em,abstain,control_abstain,invalid,control_invalid
+form_pair_2,contextciteRef_2,964,958,937,898,44,5,4.046,2.697,5.498,929,898,0,0,0,0
+form_pair_2,form_linear_2,964,958,937,934,3,0,0.311,0.0,0.726,929,924,0,0,0,0
+form_pair_2,retainRef_2,964,958,937,903,40,6,3.527,2.178,4.979,929,902,0,0,0,0
+form_pair_2,contextcite_2,964,958,937,899,44,6,3.942,2.593,5.394,929,899,0,0,0,0
+form_pair_2,full,964,958,937,907,39,9,3.112,1.763,4.564,929,908,0,0,0,0
+form_linear_2,contextciteRef_2,964,958,934,898,41,5,3.734,2.386,5.187,924,898,0,0,0,0
+form_pair_1,contextciteRef_1,964,958,927,883,49,5,4.564,3.112,6.12,924,879,0,0,0,0
+form_pair_1,form_linear_1,964,958,927,927,0,0,0.0,0.0,0.0,924,924,0,0,0,0
+form_pair_1,retainRef_1,964,958,927,882,50,5,4.668,3.216,6.224,924,878,0,0,0,0
+form_pair_1,contextcite_1,964,958,927,880,50,3,4.876,3.423,6.432,924,877,0,0,0,0
+form_pair_1,full,964,958,927,907,42,22,2.075,0.415,3.734,924,908,0,0,0,0
+form_linear_1,contextciteRef_1,964,958,927,883,49,5,4.564,3.112,6.12,924,879,0,0,0,0

@@ -1,0 +1,9 @@
+model,n,strict_equal,equal_after_tag_strip,alias_hit
+qwen3vl8b,12,0,3,12
+internvl35_8b,12,0,7,12
+smolvlm2_22b,12,0,0,9
+pixtral12b,12,0,6,12
+phi4vision15b,12,0,8,12
+qwen3vl8b_multisite,24,0,6,24
+smolvlm2_22b_multisite,24,0,0,23
+All,108,0,30,104

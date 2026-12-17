@@ -1,0 +1,86 @@
+{
+  "purpose": "Post hoc fixed-statement support diagnostic on neutral/blur cubes. No free generation.",
+  "outcome": "Best retained pair among 15 by measured mean token log-probability.",
+  "fit": "OLS, symmetric +/-1 coding, all 32 odd-cardinality states. Both fits share identical main effects.",
+  "limitation": "Pair coefficients can alias complementary fourth-order terms on this half fraction.",
+  "train_states": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    11,
+    13,
+    14,
+    16,
+    19,
+    21,
+    22,
+    25,
+    26,
+    28,
+    31,
+    32,
+    35,
+    37,
+    38,
+    41,
+    42,
+    44,
+    47,
+    49,
+    50,
+    52,
+    55,
+    56,
+    59,
+    61,
+    62
+  ],
+  "test_states": [
+    3,
+    5,
+    6,
+    9,
+    10,
+    12,
+    17,
+    18,
+    20,
+    24,
+    33,
+    34,
+    36,
+    40,
+    48
+  ],
+  "ties": "Uniform among predicted maximizers. All measured maximizers qualify.",
+  "absolute_tolerance": 1e-10,
+  "regret": "Mean pagewise difference from best measured support in nats per token.",
+  "rmse": "Square root of mean squared error across pages and all 15 pairs.",
+  "contrasts": "Pairwise minus additive hit rate in percentage points. Error reductions are additive minus pairwise.",
+  "uncertainty": "Pointwise paired page bootstrap, percentile 95% intervals, conditional on this design.",
+  "bootstrap_seed": 20261008,
+  "bootstrap_samples": 20000,
+  "numpy": "1.26.4",
+  "sources": [
+    {
+      "file": "results/rebuttal4535/qa_audit/final/cubes.jsonl",
+      "sha256": "f00ee05f1887b079f6d56d1f9f8a09c0138c05984459497cbe7c115197c2350c",
+      "rows": 1928,
+      "duplicates": 0,
+      "ignored_tail_line": null
+    }
+  ],
+  "manifests": [
+    {
+      "file": "results/rebuttal4535/pages.jsonl",
+      "sha256": "7fd681ab60d3bd7af86ee2f8b1a30f7e3f3fb9d078de9a0b6948783b9d49d053"
+    }
+  ],
+  "code": {
+    "aggregate_cubes.py": "be76a552a535bf736c4d75b924be814beb1bf887425b293ab4c285473800b85d",
+    "selectors_qa.py": "60ae7c00f9caadf176b9643542dcf398d352b56318e9653d57650d7d78028cbe",
+    "odd_support.py": "05c03f02e7d935a1677846012f941e9c90af652dc0ca84bfcb977d943e30ac39"
+  }
+}

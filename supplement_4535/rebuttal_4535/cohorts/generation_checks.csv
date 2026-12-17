@@ -1,0 +1,114 @@
+model,page,statement,generation,aliases,strict_equal,equal_after_tag_strip,alias_hit
+qwen3vl8b,rw_mars2020,"The Mars 2020 mission was launched on July 30, 2020.","The Mars 2020 mission was launched on July 30, 2020, at 11:50:01 UTC [EV-1].","[[""July 30, 2020"", ""30 July 2020""]]",0,0,1
+qwen3vl8b,rw_voyager1,"Voyager 1 was launched on September 5, 1977.","Voyager 1 was launched on September 5, 1977. [EV-1]","[[""September 5, 1977"", ""5 September 1977""]]",0,1,1
+qwen3vl8b,rw_kepler,NASA launched the Kepler space telescope in 2009.,2009 [EV-1],"[[""2009""]]",0,0,1
+qwen3vl8b,rw_iss,"The International Space Station is operated by NASA, Roscosmos, ESA, JAXA, and CSA.","NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada) [EV-1]","[[""NASA""], [""Roscosmos""], [""ESA""], [""JAXA""], [""CSA""]]",0,0,1
+qwen3vl8b,rw_switch,"The Nintendo Switch was released worldwide in most regions on March 3, 2017.","March 3, 2017 [EV-1]","[[""March 3, 2017"", ""3 March 2017""]]",0,0,1
+qwen3vl8b,rw_ipad10,"The tenth-generation iPad was released on October 26, 2022.","The tenth-generation iPad was released on October 26, 2022 [EV-1].","[[""October 26, 2022"", ""26 October 2022""]]",0,1,1
+qwen3vl8b,rw_xboxseries,"The Xbox Series X and Series S were released on November 10, 2020.","The Xbox Series X and Xbox Series S were released on November 10, 2020 [EV-1].","[[""November 10, 2020"", ""10 November 2020""]]",0,0,1
+qwen3vl8b,rw_model3,The Tesla Model 3 was introduced in 2017.,The Tesla Model 3 was introduced in 2017. [EV-1],"[[""2017""]]",0,1,1
+qwen3vl8b,rw_penicillin,Penicillin was discovered in 1928 by Alexander Fleming.,Alexander Fleming [EV-1],"[[""Alexander Fleming""]]",0,0,1
+qwen3vl8b,rw_insulin,Insulin is produced by beta cells of the pancreatic islets.,Beta cells of the pancreatic islets produce insulin. [EV-1],"[[""beta cells"", ""beta-cells"", ""β cells"", ""β-cells""]]",0,0,1
+qwen3vl8b,rw_vitamind,Vitamin D increases intestinal absorption of calcium.,Calcium [EV-1],"[[""calcium""]]",0,0,1
+qwen3vl8b,rw_aspirin,Aspirin is acetylsalicylic acid.,Aspirin is the genericized trademark for acetylsalicylic acid (ASA) [EV-1].,"[[""acetylsalicylic acid""]]",0,0,1
+internvl35_8b,rw_mars2020,"The Mars 2020 mission was launched on July 30, 2020.","The Mars 2020 mission was launched on July 30, 2020 [EV-1].","[[""July 30, 2020"", ""30 July 2020""]]",0,1,1
+internvl35_8b,rw_voyager1,"Voyager 1 was launched on September 5, 1977.","Voyager 1 was launched on September 5, 1977. [EV-1]","[[""September 5, 1977"", ""5 September 1977""]]",0,1,1
+internvl35_8b,rw_kepler,NASA launched the Kepler space telescope in 2009.,The Kepler space telescope was launched by NASA in 2009 [EV-1].,"[[""2009""]]",0,0,1
+internvl35_8b,rw_iss,"The International Space Station is operated by NASA, Roscosmos, ESA, JAXA, and CSA.","The International Space Station (ISS) is operated by five partner space agencies: NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada) [EV-1].","[[""NASA""], [""Roscosmos""], [""ESA""], [""JAXA""], [""CSA""]]",0,0,1
+internvl35_8b,rw_switch,"The Nintendo Switch was released worldwide in most regions on March 3, 2017.","The Nintendo Switch was released worldwide in most regions on March 3, 2017. [EV-1]","[[""March 3, 2017"", ""3 March 2017""]]",0,1,1
+internvl35_8b,rw_ipad10,"The tenth-generation iPad was released on October 26, 2022.","The tenth-generation iPad was released on October 26, 2022. [EV-1]","[[""October 26, 2022"", ""26 October 2022""]]",0,1,1
+internvl35_8b,rw_xboxseries,"The Xbox Series X and Series S were released on November 10, 2020.","The Xbox Series X and Series S were released on November 10, 2020. [EV-1]","[[""November 10, 2020"", ""10 November 2020""]]",0,1,1
+internvl35_8b,rw_model3,The Tesla Model 3 was introduced in 2017.,The Tesla Model 3 was introduced in 2017 [EV-1].,"[[""2017""]]",0,1,1
+internvl35_8b,rw_penicillin,Penicillin was discovered in 1928 by Alexander Fleming.,Penicillin was discovered in 1928 by the Scottish physician Alexander Fleming as a crude extract of P. rubens [EV-1].,"[[""Alexander Fleming""]]",0,0,1
+internvl35_8b,rw_insulin,Insulin is produced by beta cells of the pancreatic islets.,Insulin is produced by beta cells of the pancreatic islets [EV-1].,"[[""beta cells"", ""beta-cells"", ""β cells"", ""β-cells""]]",0,1,1
+internvl35_8b,rw_vitamind,Vitamin D increases intestinal absorption of calcium.,Vitamin D increases the intestinal absorption of calcium [EV-1].,"[[""calcium""]]",0,0,1
+internvl35_8b,rw_aspirin,Aspirin is acetylsalicylic acid.,Aspirin is the genericized trademark for acetylsalicylic acid (ASA) [EV-1].,"[[""acetylsalicylic acid""]]",0,0,1
+smolvlm2_22b,rw_mars2020,"The Mars 2020 mission was launched on July 30, 2020.","February 18, 2021","[[""July 30, 2020"", ""30 July 2020""]]",0,0,0
+smolvlm2_22b,rw_voyager1,"Voyager 1 was launched on September 5, 1977.","September 5, 1977","[[""September 5, 1977"", ""5 September 1977""]]",0,0,1
+smolvlm2_22b,rw_kepler,NASA launched the Kepler space telescope in 2009.,2009,"[[""2009""]]",0,0,1
+smolvlm2_22b,rw_iss,"The International Space Station is operated by NASA, Roscosmos, ESA, JAXA, and CSA.","NASA, ESA, JAXA, CSA, Roscosmos","[[""NASA""], [""Roscosmos""], [""ESA""], [""JAXA""], [""CSA""]]",0,0,1
+smolvlm2_22b,rw_switch,"The Nintendo Switch was released worldwide in most regions on March 3, 2017.","March 3, 2017","[[""March 3, 2017"", ""3 March 2017""]]",0,0,1
+smolvlm2_22b,rw_ipad10,"The tenth-generation iPad was released on October 26, 2022.","October 26, 2022","[[""October 26, 2022"", ""26 October 2022""]]",0,0,1
+smolvlm2_22b,rw_xboxseries,"The Xbox Series X and Series S were released on November 10, 2020.","November 10, 2020","[[""November 10, 2020"", ""10 November 2020""]]",0,0,1
+smolvlm2_22b,rw_model3,The Tesla Model 3 was introduced in 2017.,[EV-7] (year),"[[""2017""]]",0,0,0
+smolvlm2_22b,rw_penicillin,Penicillin was discovered in 1928 by Alexander Fleming.,Alexander Fleming,"[[""Alexander Fleming""]]",0,0,1
+smolvlm2_22b,rw_insulin,Insulin is produced by beta cells of the pancreatic islets.,beta cells,"[[""beta cells"", ""beta-cells"", ""β cells"", ""β-cells""]]",0,0,1
+smolvlm2_22b,rw_vitamind,Vitamin D increases intestinal absorption of calcium.,Calcium,"[[""calcium""]]",0,0,1
+smolvlm2_22b,rw_aspirin,Aspirin is acetylsalicylic acid.,salicylic acid,"[[""acetylsalicylic acid""]]",0,0,0
+pixtral12b,rw_mars2020,"The Mars 2020 mission was launched on July 30, 2020.","The Mars 2020 mission was launched on July 30, 2020 [EV-1].","[[""July 30, 2020"", ""30 July 2020""]]",0,1,1
+pixtral12b,rw_voyager1,"Voyager 1 was launched on September 5, 1977.","Voyager 1 was launched on September 5, 1977 [EV-1].","[[""September 5, 1977"", ""5 September 1977""]]",0,1,1
+pixtral12b,rw_kepler,NASA launched the Kepler space telescope in 2009.,"NASA launched the Kepler space telescope in 2009 [EV-1].
+
+Citation: [EV-1]","[[""2009""]]",0,0,1
+pixtral12b,rw_iss,"The International Space Station is operated by NASA, Roscosmos, ESA, JAXA, and CSA.","The five agencies that operate the International Space Station are NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada) [EV-1].","[[""NASA""], [""Roscosmos""], [""ESA""], [""JAXA""], [""CSA""]]",0,0,1
+pixtral12b,rw_switch,"The Nintendo Switch was released worldwide in most regions on March 3, 2017.","The Nintendo Switch was released worldwide in most regions on March 3, 2017 [EV-1].","[[""March 3, 2017"", ""3 March 2017""]]",0,1,1
+pixtral12b,rw_ipad10,"The tenth-generation iPad was released on October 26, 2022.","The tenth-generation iPad was released on October 26, 2022 [EV-1].","[[""October 26, 2022"", ""26 October 2022""]]",0,1,1
+pixtral12b,rw_xboxseries,"The Xbox Series X and Series S were released on November 10, 2020.","The Xbox Series X and Series S were released on November 10, 2020. [EV-1]","[[""November 10, 2020"", ""10 November 2020""]]",0,1,1
+pixtral12b,rw_model3,The Tesla Model 3 was introduced in 2017.,The Tesla Model 3 was introduced in 2017. [EV-1],"[[""2017""]]",0,1,1
+pixtral12b,rw_penicillin,Penicillin was discovered in 1928 by Alexander Fleming.,Alexander Fleming discovered penicillin in 1928 [EV-1].,"[[""Alexander Fleming""]]",0,0,1
+pixtral12b,rw_insulin,Insulin is produced by beta cells of the pancreatic islets.,Beta cells of the pancreatic islets produce insulin [EV-1].,"[[""beta cells"", ""beta-cells"", ""β cells"", ""β-cells""]]",0,0,1
+pixtral12b,rw_vitamind,Vitamin D increases intestinal absorption of calcium.,Vitamin D increases the intestinal absorption of calcium [EV-1].,"[[""calcium""]]",0,0,1
+pixtral12b,rw_aspirin,Aspirin is acetylsalicylic acid.,Aspirin is the genericized trademark for acetylsalicylic acid (ASA) [EV-1].,"[[""acetylsalicylic acid""]]",0,0,1
+phi4vision15b,rw_mars2020,"The Mars 2020 mission was launched on July 30, 2020.","The Mars 2020 mission was launched on July 30, 2020. [EV-1]","[[""July 30, 2020"", ""30 July 2020""]]",0,1,1
+phi4vision15b,rw_voyager1,"Voyager 1 was launched on September 5, 1977.","Voyager 1 was launched on September 5, 1977. [EV-1]","[[""September 5, 1977"", ""5 September 1977""]]",0,1,1
+phi4vision15b,rw_kepler,NASA launched the Kepler space telescope in 2009.,NASA launched the Kepler space telescope in 2009. [EV-1],"[[""2009""]]",0,1,1
+phi4vision15b,rw_iss,"The International Space Station is operated by NASA, Roscosmos, ESA, JAXA, and CSA.","The five agencies that operate the International Space Station are NASA (United States), Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada) [EV-1].","[[""NASA""], [""Roscosmos""], [""ESA""], [""JAXA""], [""CSA""]]",0,0,1
+phi4vision15b,rw_switch,"The Nintendo Switch was released worldwide in most regions on March 3, 2017.","The Nintendo Switch was released worldwide in most regions on March 3, 2017. [EV-1]","[[""March 3, 2017"", ""3 March 2017""]]",0,1,1
+phi4vision15b,rw_ipad10,"The tenth-generation iPad was released on October 26, 2022.","The tenth-generation iPad was released on October 26, 2022. [EV-1]","[[""October 26, 2022"", ""26 October 2022""]]",0,1,1
+phi4vision15b,rw_xboxseries,"The Xbox Series X and Series S were released on November 10, 2020.","The Xbox Series X and Series S were released on November 10, 2020. [EV-1]","[[""November 10, 2020"", ""10 November 2020""]]",0,1,1
+phi4vision15b,rw_model3,The Tesla Model 3 was introduced in 2017.,The Tesla Model 3 was introduced in 2017. [EV-1],"[[""2017""]]",0,1,1
+phi4vision15b,rw_penicillin,Penicillin was discovered in 1928 by Alexander Fleming.,Penicillin was discovered in 1928 by the Scottish physician Alexander Fleming. [EV-1],"[[""Alexander Fleming""]]",0,0,1
+phi4vision15b,rw_insulin,Insulin is produced by beta cells of the pancreatic islets.,Insulin is produced by beta cells of the pancreatic islets. [EV-1],"[[""beta cells"", ""beta-cells"", ""β cells"", ""β-cells""]]",0,1,1
+phi4vision15b,rw_vitamind,Vitamin D increases intestinal absorption of calcium.,Vitamin D is responsible for increasing intestinal absorption of calcium [EV-1].,"[[""calcium""]]",0,0,1
+phi4vision15b,rw_aspirin,Aspirin is acetylsalicylic acid.,Aspirin is the genericized trademark for acetylsalicylic acid (ASA). [EV-1],"[[""acetylsalicylic acid""]]",0,0,1
+qwen3vl8b_multisite,apple_airpods_max1,AirPods Max 1 has nine microphones in total.,Nine microphones total [EV-3].,"[[""nine"", ""9""]]",0,0,1
+qwen3vl8b_multisite,apple_airpods_pro2,AirPods Pro 2 uses the H2 headphone chip.,Apple H2 headphone chip [EV-3],"[[""H2""]]",0,0,1
+qwen3vl8b_multisite,apple_ipad10,The tenth-generation iPad uses the A14 Bionic chip.,The A14 Bionic chip powers the tenth-generation iPad [EV-3].,"[[""A14 Bionic""]]",0,0,1
+qwen3vl8b_multisite,apple_iphone14,iPhone 14 uses the A15 Bionic chip.,The A15 Bionic chip powers the iPhone 14. [EV-1],"[[""A15 Bionic""]]",0,0,1
+qwen3vl8b_multisite,apple_iphone15,iPhone 15 uses the A16 Bionic chip.,The A16 Bionic chip powers the iPhone 15 [EV-3].,"[[""A16 Bionic""]]",0,0,1
+qwen3vl8b_multisite,apple_iphone16,iPhone 16 uses the A18 chip.,"The chip that powers the iPhone 16 is the A18 chip, which features a 6-core CPU with 2 performance and 4 efficiency cores, a 5-core GPU, and a 16-core Neural Engine [EV-6].","[[""A18""]]",0,0,1
+qwen3vl8b_multisite,apple_macbookair_m2,The 2022 MacBook Air uses the Apple M2 chip.,The 2022 MacBook Air is powered by the Apple M2 chip [EV-5].,"[[""M2""]]",0,0,1
+qwen3vl8b_multisite,apple_watch9,Apple Watch Series 9 uses the S9 SiP.,The S9 SiP with a 64-bit dual-core processor powers the Apple Watch Series 9 [EV-6].,"[[""S9""]]",0,0,1
+qwen3vl8b_multisite,nasa_cassini,Cassini orbited Saturn.,Saturn [EV-1][EV-2][EV-3],"[[""Saturn""]]",0,0,1
+qwen3vl8b_multisite,nasa_curiosity,Curiosity launched in 2011.,Curiosity launched in 2011 [EV-4].,"[[""2011""]]",0,1,1
+qwen3vl8b_multisite,nasa_europa_clipper,"Europa Clipper launched on October 14, 2024.","Oct. 14, 2024 [EV-4]","[[""October 14, 2024"", ""Oct. 14, 2024""]]",0,0,1
+qwen3vl8b_multisite,nasa_juno,"Juno entered orbit around Jupiter on July 4, 2016.","July 4, 2016 [EV-3]","[[""July 4, 2016""]]",0,0,1
+qwen3vl8b_multisite,nasa_new_horizons,"New Horizons flew by Pluto on July 14, 2015.","July 14, 2015 [EV-5]","[[""July 14, 2015""]]",0,0,1
+qwen3vl8b_multisite,nasa_perseverance,Perseverance is searching for signs of ancient microbial life.,Perseverance is searching for signs of ancient microbial life [EV-4].,"[[""microbial life""]]",0,1,1
+qwen3vl8b_multisite,nasa_psyche,"Psyche launched on October 13, 2023.","The Psyche spacecraft launched on October 13, 2023 [EV-5].","[[""October 13, 2023"", ""Oct. 13, 2023""]]",0,0,1
+qwen3vl8b_multisite,nasa_webb_mirrors,Webb's primary mirror has 18 segments.,"The primary mirror of the James Webb Space Telescope is made up of 18 segments. This is indicated in the text [EV-3], which states that Webb has ""the iconic 18 segment primary mirror,"" and is visually supported by the image [EV-4] showing the hexagonal mirror segments. 
+
+Therefore, the answer is 18 segments. [EV-3][EV-4]","[[""18""]]",0,0,1
+qwen3vl8b_multisite,nih_celiac,Celiac disease damages the small intestine.,The small intestine [EV-4],"[[""small intestine""]]",0,0,1
+qwen3vl8b_multisite,nih_constipation,About 16 out of 100 adults have symptoms of constipation.,About 16 out of 100 adults have symptoms of constipation [EV-4].,"[[""16""]]",0,1,1
+qwen3vl8b_multisite,nih_diabetes_overview,The pancreas makes insulin.,The pancreas [EV-1],"[[""pancreas""]]",0,0,1
+qwen3vl8b_multisite,nih_gallstones,Gallstones form in the gallbladder.,Gallstones form in the gallbladder [EV-3].,"[[""gallbladder""]]",0,1,1
+qwen3vl8b_multisite,nih_gerd,"During gastroesophageal reflux, stomach contents flow back into the esophagus.","During gastroesophageal reflux, stomach contents flow back into the esophagus [EV-6].","[[""esophagus""]]",0,1,1
+qwen3vl8b_multisite,nih_kidney_nephrons,The filtering units of the kidneys are called nephrons.,The filtering units of the kidneys are called nephrons [EV-5].,"[[""nephrons""]]",0,1,1
+qwen3vl8b_multisite,nih_lactose,Lactose is a sugar naturally found in milk and milk products.,Lactose is the sugar that is naturally found in milk and milk products [EV-5].,"[[""lactose""]]",0,0,1
+qwen3vl8b_multisite,nih_peptic_ulcers,Peptic ulcers can occur on the lining of the stomach or duodenum.,Stomach and duodenum [EV-2],"[[""stomach""], [""duodenum"", ""duodenal""]]",0,0,1
+smolvlm2_22b_multisite,apple_airpods_max1,AirPods Max 1 has nine microphones in total.,Nine,"[[""nine"", ""9""]]",0,0,1
+smolvlm2_22b_multisite,apple_airpods_pro2,AirPods Pro 2 uses the H2 headphone chip.,Apple H2 headphone chip,"[[""H2""]]",0,0,1
+smolvlm2_22b_multisite,apple_ipad10,The tenth-generation iPad uses the A14 Bionic chip.,A14 Bionic chip,"[[""A14 Bionic""]]",0,0,1
+smolvlm2_22b_multisite,apple_iphone14,iPhone 14 uses the A15 Bionic chip.,A15 Bionic chip,"[[""A15 Bionic""]]",0,0,1
+smolvlm2_22b_multisite,apple_iphone15,iPhone 15 uses the A16 Bionic chip.,A16 Bionic chip,"[[""A16 Bionic""]]",0,0,1
+smolvlm2_22b_multisite,apple_iphone16,iPhone 16 uses the A18 chip.,A18 chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU 16-core Neural Engine,"[[""A18""]]",0,0,1
+smolvlm2_22b_multisite,apple_macbookair_m2,The 2022 MacBook Air uses the Apple M2 chip.,The 2022 MacBook Air is powered by the Apple M2 chip.,"[[""M2""]]",0,0,1
+smolvlm2_22b_multisite,apple_watch9,Apple Watch Series 9 uses the S9 SiP.,64-bit dual-core processor,"[[""S9""]]",0,0,0
+smolvlm2_22b_multisite,nasa_cassini,Cassini orbited Saturn.,Saturn,"[[""Saturn""]]",0,0,1
+smolvlm2_22b_multisite,nasa_curiosity,Curiosity launched in 2011.,2011,"[[""2011""]]",0,0,1
+smolvlm2_22b_multisite,nasa_europa_clipper,"Europa Clipper launched on October 14, 2024.","Oct. 14, 2024","[[""October 14, 2024"", ""Oct. 14, 2024""]]",0,0,1
+smolvlm2_22b_multisite,nasa_juno,"Juno entered orbit around Jupiter on July 4, 2016.","[EV-7] (text)
+On July 4, 2016, Juno entered orbit around Jupiter.","[[""July 4, 2016""]]",0,0,1
+smolvlm2_22b_multisite,nasa_new_horizons,"New Horizons flew by Pluto on July 14, 2015.","July 14, 2015","[[""July 14, 2015""]]",0,0,1
+smolvlm2_22b_multisite,nasa_perseverance,Perseverance is searching for signs of ancient microbial life.,The Perseverance rover is searching for signs of ancient microbial life.,"[[""microbial life""]]",0,0,1
+smolvlm2_22b_multisite,nasa_psyche,"Psyche launched on October 13, 2023.","Oct. 13, 2023","[[""October 13, 2023"", ""Oct. 13, 2023""]]",0,0,1
+smolvlm2_22b_multisite,nasa_webb_mirrors,Webb's primary mirror has 18 segments.,18,"[[""18""]]",0,0,1
+smolvlm2_22b_multisite,nih_celiac,Celiac disease damages the small intestine.,The small intestine,"[[""small intestine""]]",0,0,1
+smolvlm2_22b_multisite,nih_constipation,About 16 out of 100 adults have symptoms of constipation.,16 out of 100 adults have symptoms of constipation.,"[[""16""]]",0,0,1
+smolvlm2_22b_multisite,nih_diabetes_overview,The pancreas makes insulin.,pancreas,"[[""pancreas""]]",0,0,1
+smolvlm2_22b_multisite,nih_gallstones,Gallstones form in the gallbladder.,Gallbladder,"[[""gallbladder""]]",0,0,1
+smolvlm2_22b_multisite,nih_gerd,"During gastroesophageal reflux, stomach contents flow back into the esophagus.",The stomach contents flow back into the esophagus.,"[[""esophagus""]]",0,0,1
+smolvlm2_22b_multisite,nih_kidney_nephrons,The filtering units of the kidneys are called nephrons.,The nephrons,"[[""nephrons""]]",0,0,1
+smolvlm2_22b_multisite,nih_lactose,Lactose is a sugar naturally found in milk and milk products.,Answer: lactose,"[[""lactose""]]",0,0,1
+smolvlm2_22b_multisite,nih_peptic_ulcers,Peptic ulcers can occur on the lining of the stomach or duodenum.,Peptic ulcers can occur on the lining of the stomach and duodenum.,"[[""stomach""], [""duodenum"", ""duodenal""]]",0,0,1

@@ -1,0 +1,2001 @@
+model,page,cohort,group,pool_size,eligible,has_field,alpha,mask_diff,answer_diff,draft_has_tag,pair_mask,pair_hit,pair_em,pair_abstain,pair_invalid,main_mask,main_hit,main_em,main_abstain,main_invalid
+qwen3vl8b,apple_airpods_max1,official24,Apple,2,2,0,0.1,1,1,0,2-5,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,apple_airpods_pro2,official24,Apple,3,3,0,0.01,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,apple_ipad10,official24,Apple,1,1,0,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,apple_iphone14,official24,Apple,2,2,0,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,apple_iphone15,official24,Apple,2,2,0,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,apple_iphone16,official24,Apple,3,3,1,0.1,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,apple_macbookair_m2,official24,Apple,2,2,0,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,apple_watch9,official24,Apple,2,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,cma_101646,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,cma_102578,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,cma_105933,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,cma_106088,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,cma_107008,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,cma_108501,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_108541,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_108544,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,cma_108555,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,0-1,0,0,1,0,0-3,1,1,0,0
+qwen3vl8b,cma_109245,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_110060,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,cma_110180,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,cma_110565,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,cma_111435,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,cma_111702,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_112586,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,cma_112856,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,cma_115067,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,cma_115405,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,cma_117028,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,2-3,0,0,1,0,2-3,0,0,1,0
+qwen3vl8b,cma_118663,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,cma_118679,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_119326,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,cma_121188,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,cma_121273,new964,Cleveland Museum of Art,2,2,1,0.01,1,1,0,2-5,0,0,1,0,1-5,1,1,0,0
+qwen3vl8b,cma_122323,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,cma_122344,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,cma_122346,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,0-1,0,0,1,0,1-4,1,1,0,0
+qwen3vl8b,cma_122349,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,cma_122350,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,cma_122351,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,cma_122920,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,cma_123168,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_123424,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,cma_123435,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,cma_124080,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,cma_124256,new964,Cleveland Museum of Art,3,2,1,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_124796,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,cma_125104,new964,Cleveland Museum of Art,2,2,1,1.0,1,1,0,4-5,0,0,1,0,3-4,1,1,0,0
+qwen3vl8b,cma_125247,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_125249,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,cma_126219,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,1-3,1,0,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_127571,new964,Cleveland Museum of Art,3,3,1,0.01,1,1,0,2-5,1,0,0,0,0-5,1,1,0,0
+qwen3vl8b,cma_127572,new964,Cleveland Museum of Art,2,2,0,10.0,1,0,0,4-5,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,cma_128285,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,cma_128363,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_128390,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,cma_128391,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,cma_128392,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,cma_128394,new964,Cleveland Museum of Art,3,2,1,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,cma_128874,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,cma_129221,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,cma_129300,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,cma_130391,new964,Cleveland Museum of Art,2,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,cma_130392,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_130457,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_131337,new964,Cleveland Museum of Art,2,1,1,10.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_131819,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,cma_132616,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_134072,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,cma_134951,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,3-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,cma_135173,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,cma_135214,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,cma_135265,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,cma_135310,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,cma_135336,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,cma_135382,new964,Cleveland Museum of Art,2,2,1,1.0,1,1,0,1-3,1,0,0,0,1-4,0,0,1,0
+qwen3vl8b,cma_135420,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,cma_135428,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_135515,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,cma_135539,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,cma_135920,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_135931,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,cma_135964,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_136507,new964,Cleveland Museum of Art,2,2,1,0.01,1,1,0,0-5,0,0,1,0,1-5,1,1,0,0
+qwen3vl8b,cma_136509,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,cma_136680,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,cma_136682,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,cma_136822,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,cma_136823,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,0,1,0,0,0-2,0,1,0,0
+qwen3vl8b,cma_136899,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,cma_136911,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,cma_136922,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_137195,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_137259,new964,Cleveland Museum of Art,3,3,1,10.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,cma_138359,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,cma_138369,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,cma_139727,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,cma_140408,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,cma_140427,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,cma_141639,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,cma_141641,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,1-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,cma_141927,new964,Cleveland Museum of Art,1,1,0,10.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+qwen3vl8b,cma_141929,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_141935,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_142292,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_142298,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,cma_142311,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,cma_142470,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,cma_142473,new964,Cleveland Museum of Art,2,2,1,0.01,1,0,0,0-1,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,cma_142559,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,cma_142664,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_142716,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,cma_142741,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_142744,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,cma_142745,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_142769,new964,Cleveland Museum of Art,3,3,1,0.01,1,1,0,1-2,0,0,1,0,2-5,0,0,0,0
+qwen3vl8b,cma_142792,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,cma_143278,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,cma_143761,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,cma_143772,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,cma_144216,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,cma_144303,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,cma_144743,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_144967,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,cma_145452,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,cma_145463,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_146143,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_147017,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,cma_147020,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,cma_147479,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,cma_148753,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,cma_149105,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,cma_149108,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_149386,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,cma_149791,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,0-1,1,0,0,0,1-4,0,0,1,0
+qwen3vl8b,cma_150156,new964,Cleveland Museum of Art,2,2,0,1.0,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+qwen3vl8b,cma_150158,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_150159,new964,Cleveland Museum of Art,3,2,1,0.1,1,1,0,2-4,1,0,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_150693,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,cma_150718,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,2-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,cma_150955,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_152006,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,cma_152263,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,cma_153603,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,1-3,1,0,0,0,1-2,0,0,1,0
+qwen3vl8b,cma_155626,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_155783,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,cma_155822,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,cma_155860,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,cma_156420,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,cma_157331,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,cma_160289,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,cma_162623,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,cma_163043,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,cma_163448,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,cma_165186,new964,Cleveland Museum of Art,3,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_169187,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,cma_170082,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,cma_171296,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,cma_172815,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,cma_172828,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,cma_174043,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,cma_294155,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,cma_302209,new964,Cleveland Museum of Art,4,4,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,cma_307326,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,cma_376229,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_543981,new964,Cleveland Museum of Art,2,2,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,cma_78982,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,cma_81391,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,cma_86491,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,cma_92844,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,cma_92936,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,cma_92937,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,cma_93014,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,cma_93015,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,cma_93234,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,cma_94966,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,cma_94979,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,cma_95259,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,cma_95265,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,cma_96175,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_97157,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,cma_97797,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,cma_97971,new964,Cleveland Museum of Art,3,2,1,1.0,1,1,0,2-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,cma_97997,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,cma_98627,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,cma_99443,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,geo_albania,new964,Wikipedia geography,2,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,geo_argentina,new964,Wikipedia geography,3,1,1,10.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,geo_armenia,new964,Wikipedia geography,3,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,geo_austria,new964,Wikipedia geography,3,3,0,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,geo_bhutan,new964,Wikipedia geography,3,2,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,geo_brazil,new964,Wikipedia geography,1,1,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,geo_canada,new964,Wikipedia geography,2,2,0,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,geo_china,new964,Wikipedia geography,3,3,0,10.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,geo_colombia,new964,Wikipedia geography,2,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,geo_costa_rica,new964,Wikipedia geography,4,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,geo_cuba,new964,Wikipedia geography,3,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,geo_cyprus,new964,Wikipedia geography,3,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,geo_denmark,new964,Wikipedia geography,3,3,0,10.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,geo_ethiopia,new964,Wikipedia geography,3,1,1,1.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,geo_france,new964,Wikipedia geography,3,3,0,10.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,geo_greece,new964,Wikipedia geography,3,3,0,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,geo_honduras,new964,Wikipedia geography,3,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,geo_hungary,new964,Wikipedia geography,3,3,0,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,geo_iceland,new964,Wikipedia geography,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,geo_india,new964,Wikipedia geography,2,2,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,geo_japan,new964,Wikipedia geography,3,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,geo_jordan,new964,Wikipedia geography,3,2,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,geo_laos,new964,Wikipedia geography,2,2,0,10.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,geo_lithuania,new964,Wikipedia geography,3,3,0,0.1,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,geo_madagascar,new964,Wikipedia geography,3,2,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,geo_morocco,new964,Wikipedia geography,2,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,geo_oman,new964,Wikipedia geography,2,2,1,1.0,1,1,0,2-4,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,geo_philippines,new964,Wikipedia geography,3,3,0,10.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,geo_portugal,new964,Wikipedia geography,3,3,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,geo_qatar,new964,Wikipedia geography,3,3,0,10.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,geo_senegal,new964,Wikipedia geography,3,2,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,geo_serbia,new964,Wikipedia geography,3,3,0,10.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,geo_south_korea,new964,Wikipedia geography,3,2,1,10.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,geo_spain,new964,Wikipedia geography,3,3,0,10.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,geo_sweden,new964,Wikipedia geography,1,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,geo_turkey,new964,Wikipedia geography,3,1,1,10.0,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,geo_united_states,new964,Wikipedia geography,2,2,0,10.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,geo_uruguay,new964,Wikipedia geography,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,geo_venezuela,new964,Wikipedia geography,3,1,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,geo_zambia,new964,Wikipedia geography,3,2,1,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,hubble_heic0206c,new964,ESA/Hubble,1,1,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,hubble_heic0502a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,hubble_heic0515a,new964,ESA/Hubble,3,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,hubble_heic0814d,new964,ESA/Hubble,2,1,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,hubble_heic0822b,new964,ESA/Hubble,3,1,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,hubble_heic0912a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,hubble_heic1104a,new964,ESA/Hubble,2,1,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,hubble_heic1105a,new964,ESA/Hubble,3,1,1,10.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,hubble_heic1215a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,hubble_heic1310a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,hubble_heic1401a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,hubble_heic1509c,new964,ESA/Hubble,3,3,0,10.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,hubble_heic1509f,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,hubble_heic1709a,new964,ESA/Hubble,2,2,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,hubble_heic1920c,new964,ESA/Hubble,1,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,hubble_heic2018b,new964,ESA/Hubble,2,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,hubble_heic2310a,new964,ESA/Hubble,2,2,1,0.01,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,hubble_heic2507a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,hubble_heic2607a,new964,ESA/Hubble,2,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,hubble_opo2506,new964,ESA/Hubble,2,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,hubble_opo9828a,new964,ESA/Hubble,3,3,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,hubble_opo9940a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,hubble_potm2608a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,hubble_potm2611a,new964,ESA/Hubble,3,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,hubble_potw1020a,new964,ESA/Hubble,2,1,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,hubble_potw1402a,new964,ESA/Hubble,2,1,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,hubble_potw1441a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,hubble_potw1448a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,hubble_potw1449a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,hubble_potw1540a,new964,ESA/Hubble,2,2,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,hubble_potw1629a,new964,ESA/Hubble,3,3,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,hubble_potw1724a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,hubble_potw1747a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,hubble_potw1752a,new964,ESA/Hubble,1,1,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,hubble_potw1822a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,hubble_potw1901a,new964,ESA/Hubble,1,1,0,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,hubble_potw2031a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,hubble_potw2034a,new964,ESA/Hubble,3,1,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,hubble_potw2223a,new964,ESA/Hubble,2,1,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,hubble_potw2224a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,hubble_potw2234a,new964,ESA/Hubble,3,3,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,hubble_potw2252a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,hubble_potw2309a,new964,ESA/Hubble,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,hubble_potw2311a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,hubble_potw2313a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,hubble_potw2323a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,hubble_potw2343a,new964,ESA/Hubble,3,3,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,hubble_potw2429a,new964,ESA/Hubble,2,1,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,hubble_potw2440a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,hubble_potw2444a,new964,ESA/Hubble,3,1,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,hubble_potw2508a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,hubble_potw2516a,new964,ESA/Hubble,1,1,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,hubble_potw2520a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,hubble_potw2528a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,hubble_potw2537a,new964,ESA/Hubble,2,2,0,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,hubble_potw2542a,new964,ESA/Hubble,2,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nasa_cassini,official24,NASA,2,2,1,10.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nasa_curiosity,official24,NASA,2,2,0,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nasa_europa_clipper,official24,NASA,3,3,0,0.01,1,1,0,2-3,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nasa_juno,official24,NASA,2,2,0,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nasa_new_horizons,official24,NASA,2,2,0,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,nasa_perseverance,official24,NASA,2,2,0,0.1,0,0,0,0-1,0,0,0,0,0-1,0,0,0,0
+qwen3vl8b,nasa_psyche,official24,NASA,3,3,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nasa_webb_mirrors,official24,NASA,1,1,0,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nih_celiac,official24,NIH/NIDDK,3,3,0,10.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,nih_constipation,official24,NIH/NIDDK,1,1,0,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nih_diabetes_overview,official24,NIH/NIDDK,3,3,0,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nih_gallstones,official24,NIH/NIDDK,2,2,0,10.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nih_gerd,official24,NIH/NIDDK,3,2,1,10.0,1,1,0,1-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nih_kidney_nephrons,official24,NIH/NIDDK,2,2,0,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nih_lactose,official24,NIH/NIDDK,3,3,0,10.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nih_peptic_ulcers,official24,NIH/NIDDK,2,2,0,10.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_1000,new964,Nobel Prize,3,3,0,0.1,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_1002,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_1005,new964,Nobel Prize,2,1,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_1008,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_1012,new964,Nobel Prize,3,3,0,0.1,1,0,0,2-5,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_1015,new964,Nobel Prize,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,nobel_1016,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_1021,new964,Nobel Prize,1,1,0,0.1,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_1023,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_1024,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_1028,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_1030,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_1033,new964,Nobel Prize,2,2,0,0.1,1,0,0,4-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_1035,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,nobel_1036,new964,Nobel Prize,3,2,1,0.01,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,nobel_1038,new964,Nobel Prize,3,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_104,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_1040,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_1041,new964,Nobel Prize,1,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,nobel_1044,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_1046,new964,Nobel Prize,3,3,1,0.01,1,1,0,2-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,nobel_1049,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_105,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_1056,new964,Nobel Prize,2,2,0,0.1,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_106,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_111,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_112,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_115,new964,Nobel Prize,3,1,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_118,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_119,new964,Nobel Prize,3,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_122,new964,Nobel Prize,3,1,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_123,new964,Nobel Prize,3,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_126,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_129,new964,Nobel Prize,2,1,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_133,new964,Nobel Prize,3,3,0,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_140,new964,Nobel Prize,3,1,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_147,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_149,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,nobel_153,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_154,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_155,new964,Nobel Prize,2,1,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_167,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_168,new964,Nobel Prize,3,3,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_169,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-4,1,0,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_174,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,nobel_176,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_178,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_181,new964,Nobel Prize,3,3,0,1.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_183,new964,Nobel Prize,1,1,0,1.0,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,nobel_184,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_186,new964,Nobel Prize,3,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_191,new964,Nobel Prize,3,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_192,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_195,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_198,new964,Nobel Prize,3,3,0,0.01,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,nobel_199,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_20,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_202,new964,Nobel Prize,3,2,1,0.1,1,0,0,1-5,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_203,new964,Nobel Prize,3,3,1,1.0,1,1,0,0-2,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_206,new964,Nobel Prize,2,1,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_208,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_21,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_210,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_212,new964,Nobel Prize,1,1,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_214,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_216,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_218,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_219,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_223,new964,Nobel Prize,3,3,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_229,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,nobel_231,new964,Nobel Prize,4,4,0,0.01,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,nobel_234,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_235,new964,Nobel Prize,2,2,0,0.1,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_238,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_240,new964,Nobel Prize,3,3,0,1.0,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_241,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_243,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_245,new964,Nobel Prize,3,3,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_247,new964,Nobel Prize,2,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_25,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_250,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-3,0,0,1,0,1-3,0,0,1,0
+qwen3vl8b,nobel_26,new964,Nobel Prize,1,1,0,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_260,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_261,new964,Nobel Prize,3,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_262,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_268,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_27,new964,Nobel Prize,1,1,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_270,new964,Nobel Prize,2,1,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_271,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_273,new964,Nobel Prize,2,2,1,0.01,1,1,0,0-1,1,1,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_279,new964,Nobel Prize,2,2,1,0.1,1,0,0,4-5,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_281,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_283,new964,Nobel Prize,3,3,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_287,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_288,new964,Nobel Prize,2,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nobel_289,new964,Nobel Prize,3,3,0,0.1,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_290,new964,Nobel Prize,3,3,0,10.0,1,0,0,1-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_294,new964,Nobel Prize,3,1,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_297,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_300,new964,Nobel Prize,2,2,0,0.01,0,0,0,2-3,0,0,1,0,2-3,0,0,1,0
+qwen3vl8b,nobel_301,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_302,new964,Nobel Prize,1,1,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_303,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_304,new964,Nobel Prize,3,3,0,1.0,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,nobel_306,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,nobel_309,new964,Nobel Prize,2,2,0,0.1,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_31,new964,Nobel Prize,1,1,0,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_314,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_319,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,nobel_32,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_320,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_322,new964,Nobel Prize,2,2,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,nobel_326,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_33,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_335,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-5,1,0,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_336,new964,Nobel Prize,3,3,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_347,new964,Nobel Prize,3,3,0,0.1,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_348,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nobel_349,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_350,new964,Nobel Prize,2,2,1,1.0,1,1,0,4-5,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,nobel_355,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_357,new964,Nobel Prize,3,3,1,0.1,1,1,0,2-3,1,1,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_360,new964,Nobel Prize,2,2,1,0.01,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_369,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_37,new964,Nobel Prize,3,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_373,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_377,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_380,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_383,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_385,new964,Nobel Prize,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+qwen3vl8b,nobel_387,new964,Nobel Prize,3,3,0,1.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_39,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_391,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-3,0,0,1,0,2-3,0,0,1,0
+qwen3vl8b,nobel_392,new964,Nobel Prize,3,3,0,1.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_394,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_396,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_397,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_398,new964,Nobel Prize,2,1,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nobel_399,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_4,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,nobel_400,new964,Nobel Prize,3,3,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_402,new964,Nobel Prize,3,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_405,new964,Nobel Prize,2,1,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_406,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_41,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_411,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_412,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_413,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_417,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_418,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_421,new964,Nobel Prize,2,1,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_423,new964,Nobel Prize,3,1,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_426,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_428,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_43,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-3,1,1,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_434,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_440,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_442,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_443,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_444,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_449,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_45,new964,Nobel Prize,3,1,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_451,new964,Nobel Prize,3,3,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,nobel_452,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_453,new964,Nobel Prize,2,2,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,nobel_454,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nobel_455,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_457,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_46,new964,Nobel Prize,3,3,1,0.01,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_460,new964,Nobel Prize,3,3,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_465,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_47,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,nobel_471,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_472,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_475,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_476,new964,Nobel Prize,3,3,1,0.01,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_478,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_479,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_484,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nobel_485,new964,Nobel Prize,2,2,0,0.01,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_489,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_491,new964,Nobel Prize,3,3,0,0.01,1,0,0,1-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_492,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_494,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_496,new964,Nobel Prize,2,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_497,new964,Nobel Prize,2,2,1,0.01,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_499,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_50,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_501,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_502,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_506,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_511,new964,Nobel Prize,3,3,0,0.01,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_513,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_518,new964,Nobel Prize,3,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_52,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_520,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,nobel_530,new964,Nobel Prize,2,2,0,0.1,1,0,0,4-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,nobel_533,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,nobel_54,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,nobel_543,new964,Nobel Prize,3,3,0,1.0,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_546,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nobel_55,new964,Nobel Prize,1,1,0,0.1,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_553,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_555,new964,Nobel Prize,1,1,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_556,new964,Nobel Prize,3,3,0,0.01,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_563,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_569,new964,Nobel Prize,1,1,0,1.0,0,0,0,1-3,0,0,1,0,1-3,0,0,1,0
+qwen3vl8b,nobel_575,new964,Nobel Prize,3,1,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_576,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_578,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,nobel_579,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-3,0,0,1,0,1-3,0,0,1,0
+qwen3vl8b,nobel_581,new964,Nobel Prize,3,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_584,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_588,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,nobel_59,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_594,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_60,new964,Nobel Prize,3,3,0,1.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_600,new964,Nobel Prize,2,2,0,0.01,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_602,new964,Nobel Prize,3,3,0,1.0,0,0,0,1-3,0,0,1,0,1-3,0,0,1,0
+qwen3vl8b,nobel_605,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,nobel_610,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_613,new964,Nobel Prize,3,3,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,nobel_615,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_617,new964,Nobel Prize,2,2,0,0.1,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_618,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_619,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-3,0,0,1,0,1-3,0,0,1,0
+qwen3vl8b,nobel_62,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_620,new964,Nobel Prize,2,1,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_623,new964,Nobel Prize,1,1,1,0.01,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_626,new964,Nobel Prize,1,1,0,0.01,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_631,new964,Nobel Prize,3,3,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_634,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_638,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_647,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_65,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nobel_651,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-5,1,0,0,0,3-5,1,1,0,0
+qwen3vl8b,nobel_653,new964,Nobel Prize,2,2,1,0.01,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_654,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_655,new964,Nobel Prize,3,3,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,nobel_658,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_664,new964,Nobel Prize,4,4,0,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,nobel_671,new964,Nobel Prize,2,2,0,0.1,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,nobel_673,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_674,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_68,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_680,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_682,new964,Nobel Prize,2,2,1,1.0,1,1,0,1-2,1,1,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_683,new964,Nobel Prize,3,3,0,0.1,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_684,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nobel_685,new964,Nobel Prize,3,3,0,0.1,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_690,new964,Nobel Prize,3,3,1,1.0,1,1,0,4-5,1,0,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_692,new964,Nobel Prize,2,1,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_696,new964,Nobel Prize,2,1,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nobel_702,new964,Nobel Prize,1,1,0,1.0,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,nobel_707,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_718,new964,Nobel Prize,3,1,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_720,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_721,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_722,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_727,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_730,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_731,new964,Nobel Prize,3,2,1,1.0,1,1,0,1-4,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_732,new964,Nobel Prize,3,3,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,nobel_734,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_737,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nobel_739,new964,Nobel Prize,2,2,0,0.1,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,nobel_74,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_741,new964,Nobel Prize,2,2,1,0.1,1,1,0,0-5,1,1,0,0,0-1,1,0,0,0
+qwen3vl8b,nobel_745,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-5,1,1,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_749,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,nobel_750,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_752,new964,Nobel Prize,3,3,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_760,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_767,new964,Nobel Prize,2,2,0,0.1,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_769,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,nobel_770,new964,Nobel Prize,1,1,0,1.0,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_771,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_772,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_773,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,nobel_779,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_79,new964,Nobel Prize,2,1,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_792,new964,Nobel Prize,3,2,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_794,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_796,new964,Nobel Prize,2,1,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_800,new964,Nobel Prize,2,2,1,0.01,1,1,0,0-3,1,1,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_803,new964,Nobel Prize,2,2,1,0.01,1,1,0,3-5,1,1,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_807,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,nobel_809,new964,Nobel Prize,3,2,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_811,new964,Nobel Prize,3,3,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,nobel_814,new964,Nobel Prize,2,1,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_815,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_82,new964,Nobel Prize,2,1,1,0.01,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_821,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_822,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,nobel_827,new964,Nobel Prize,3,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,nobel_828,new964,Nobel Prize,3,3,0,1.0,1,0,0,0-1,0,0,1,0,1-3,0,0,1,0
+qwen3vl8b,nobel_833,new964,Nobel Prize,3,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,nobel_837,new964,Nobel Prize,3,3,1,0.01,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_838,new964,Nobel Prize,2,1,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_84,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,nobel_840,new964,Nobel Prize,2,2,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,nobel_841,new964,Nobel Prize,1,1,1,0.01,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_843,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_844,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_846,new964,Nobel Prize,1,1,0,1.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_851,new964,Nobel Prize,2,1,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_855,new964,Nobel Prize,3,3,1,0.1,1,0,0,1-4,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,nobel_857,new964,Nobel Prize,3,1,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_86,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_863,new964,Nobel Prize,2,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_865,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_866,new964,Nobel Prize,4,3,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_868,new964,Nobel Prize,2,2,0,10.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_87,new964,Nobel Prize,2,2,0,0.01,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,nobel_872,new964,Nobel Prize,3,3,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,nobel_874,new964,Nobel Prize,2,2,0,0.1,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,nobel_878,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,nobel_879,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_882,new964,Nobel Prize,2,1,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_883,new964,Nobel Prize,2,2,0,0.01,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_884,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_887,new964,Nobel Prize,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+qwen3vl8b,nobel_888,new964,Nobel Prize,3,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+qwen3vl8b,nobel_890,new964,Nobel Prize,3,3,0,1.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,nobel_894,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_9,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_906,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,nobel_907,new964,Nobel Prize,2,2,1,0.1,1,1,0,1-3,1,0,0,0,0-1,1,1,0,0
+qwen3vl8b,nobel_91,new964,Nobel Prize,3,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_910,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_913,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,nobel_914,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_917,new964,Nobel Prize,3,3,0,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,nobel_918,new964,Nobel Prize,2,2,0,0.1,0,0,0,2-3,0,0,1,0,2-3,0,0,1,0
+qwen3vl8b,nobel_919,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_921,new964,Nobel Prize,3,3,0,1.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,nobel_927,new964,Nobel Prize,3,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,nobel_931,new964,Nobel Prize,1,1,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+qwen3vl8b,nobel_933,new964,Nobel Prize,2,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_938,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,nobel_939,new964,Nobel Prize,2,2,0,0.1,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,nobel_940,new964,Nobel Prize,3,3,0,0.1,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,nobel_941,new964,Nobel Prize,3,3,0,1.0,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,nobel_945,new964,Nobel Prize,3,3,0,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_949,new964,Nobel Prize,2,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_95,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_958,new964,Nobel Prize,2,1,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,nobel_960,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,nobel_962,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_964,new964,Nobel Prize,2,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_968,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,nobel_970,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,nobel_972,new964,Nobel Prize,2,2,1,0.01,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_975,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,nobel_976,new964,Nobel Prize,3,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_978,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_982,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,nobel_983,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_985,new964,Nobel Prize,3,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,nobel_986,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,nobel_987,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,nobel_988,new964,Nobel Prize,2,2,0,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,nobel_99,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+qwen3vl8b,nobel_990,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,nobel_993,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,rw_aspirin,wiki12,health,1,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,rw_insulin,wiki12,health,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,rw_ipad10,wiki12,product,2,2,0,1.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,rw_iss,wiki12,technology,1,1,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+qwen3vl8b,rw_kepler,wiki12,technology,2,2,0,0.1,1,0,0,2-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,rw_mars2020,wiki12,technology,2,2,0,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,rw_model3,wiki12,product,2,2,0,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+qwen3vl8b,rw_penicillin,wiki12,health,3,3,0,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,rw_switch,wiki12,product,2,2,0,0.1,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,rw_vitamind,wiki12,health,3,3,1,1.0,1,0,0,2-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,rw_voyager1,wiki12,technology,3,3,0,0.01,1,1,0,0-1,1,1,0,0,0-2,1,0,0,0
+qwen3vl8b,rw_xboxseries,wiki12,product,2,2,0,0.1,1,1,0,0-5,1,1,0,0,0-1,1,0,0,0
+qwen3vl8b,wild_00fd3fc07ce3e41,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_039a98ee54d2b48,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_043324f339b63a9,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_0445515bae06e45,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_0480724624270be,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,wild_05ba195e7322d6f,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_05dcc010752b513,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_05ddb0939df5b84,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_074bd8ca7cd20ba,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_077bedb9f947aa5,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_0a68d0db52777f8,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_0ad4e358bfcd791,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,wild_0b5bb96a80349c8,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_0b6a9b71443c2f4,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_0bc6f64eb576378,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-4,0,0,0,0,0-4,0,0,0,0
+qwen3vl8b,wild_0d96ecad465259c,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,wild_0e90182c361ffab,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,wild_0f3143b81d66917,new964,Wikipedia wildlife,3,3,0,1.0,1,1,0,0-1,0,0,1,0,1-2,0,0,0,0
+qwen3vl8b,wild_0fa2d69a9f7b055,new964,Wikipedia wildlife,3,3,0,0.01,0,0,0,2-3,0,0,0,0,2-3,0,0,0,0
+qwen3vl8b,wild_107a6c6c888a709,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_12f08e027e572d0,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_149ab3ae7e9576c,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_154ed25dc1ec71c,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_15dec8b68e9505d,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_1776c156caf1722,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+qwen3vl8b,wild_17ff5748acb6468,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_187e5c294006abe,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_190fccaa45d0dc1,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_195d9da370003c6,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+qwen3vl8b,wild_1ad37ea4a580272,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_1b1838b98e311cd,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_1bcd72e6072a42a,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_1bf00e1f16614b8,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_1ca52a6bb73a9a5,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_1cba970edfafb62,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_1cffb23dbf6b4de,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,wild_1d225ae3d870af7,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_1e472e92ff3adde,new964,Wikipedia wildlife,3,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_1edf37235fad140,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_1f1c13260b23424,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_1f99f7269f3d8b3,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_2098aca4a0103c7,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_215ec815a17f0d4,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_2299446a7b771bf,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_23fb4dac22399a3,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_241c029bc56a1a1,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_268c7a8da1d9c2f,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_2799bd16ac2da3d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_27c02e2552edda4,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_27dccc15f144917,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_2abe350fa425b2e,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_2b0b40646de2dd4,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+qwen3vl8b,wild_2b19a405d53d09f,new964,Wikipedia wildlife,2,2,0,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_2b28053a00f7228,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_2b283c04debde08,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+qwen3vl8b,wild_2c3d998821fb985,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_2cd42e5ebcc2b9a,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_2d7ede60a12372e,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_2e08b961f79696d,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_2e1259eb49b1b97,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_300a45e7450c735,new964,Wikipedia wildlife,2,2,1,0.1,1,0,0,1-3,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_31452942dffb33a,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_31b1e6db847e8ee,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_331808dbde0f5da,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_3367b9e0a0bb79c,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_33ee71ca86f275a,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,2-4,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_341d748395c796c,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+qwen3vl8b,wild_342a232bb6006af,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,wild_348ea47fea07f90,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_34c5c1ddcad1d9a,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_3558902bd634731,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_359544f777735f0,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_359ca5eb295a9ac,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_35cd5b5ae1dd65e,new964,Wikipedia wildlife,2,2,1,0.1,1,0,0,2-5,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_3766be4ed778776,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_37a4189cc56603d,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_392c795f05779e1,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_394fed19a138078,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_39b5d765fd83514,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_3a5704f5b63d6c2,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,wild_3a7e5263a211179,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_3ae1c18637c559e,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_3b96c34d1afc108,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_3d17c18a631ce4f,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_3ef01494e872c0f,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_3f0c125b79c5eee,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,wild_3f58ffdf38a07e6,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_40716440147e8d6,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_40ee8799b240e07,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_425d0ba16530e85,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_4295ccaca364982,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_4356cd9a01572b5,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_43f0026b3b97987,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,1-2,0,0,1,0,1-2,0,0,1,0
+qwen3vl8b,wild_4414ec1e838a457,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_46cc0998156ab21,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_483eb11a05f9b9d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_4848258f80320cc,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_498ec3336038329,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,0-2,0,0,0,0,0-2,0,0,0,0
+qwen3vl8b,wild_49a8c863783b228,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_4a1e3c91c0db2df,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_4a6870c3a7f1467,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_4cbf9a799ff0cef,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_4d2669e0a8b4a1b,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_4d36aa3fe7418be,new964,Wikipedia wildlife,2,2,0,10.0,1,1,0,2-4,1,1,0,0,1-4,0,0,1,0
+qwen3vl8b,wild_4e5d399cd13dc85,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_4eb4372f6976663,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,wild_4fc54ee1af8a5b5,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_50357ba829445fa,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,0-5,0,0,0,0,0-5,0,0,0,0
+qwen3vl8b,wild_50579f8ce756f9e,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_50a8ef1268554b9,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,wild_52b1afa3d233192,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_5392ac4f358318c,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_54877044bac8fe9,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+qwen3vl8b,wild_54b5c95b55c20bf,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,wild_54bb902eb1f04a1,new964,Wikipedia wildlife,3,2,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_5574be37306e9a8,new964,Wikipedia wildlife,3,2,1,10.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_563fe129f497965,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_565ae6749224142,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_5886f74198523d3,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-4,0,0,0,0,0-4,0,0,0,0
+qwen3vl8b,wild_58de0e4f8a62a3f,new964,Wikipedia wildlife,2,2,1,0.1,1,0,0,0-2,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_591355cc97690b2,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_5a1456f52d52c56,new964,Wikipedia wildlife,2,2,0,1.0,1,1,0,0-5,0,0,0,0,2-4,0,0,1,0
+qwen3vl8b,wild_5a255d6232bc0ef,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_5e497a0f53366f2,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,wild_5e5121168080d70,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,1-5,0,0,1,0,1-5,0,0,1,0
+qwen3vl8b,wild_5e6d0f53c81067f,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,1-4,0,0,1,0,1-4,0,0,1,0
+qwen3vl8b,wild_5f59dcfade3bd62,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+qwen3vl8b,wild_60f9e0c7faa5187,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_618fa4ca29a6897,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_63e06671ac62ebf,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_65cb2b6a793b344,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,wild_65e729726cc17b2,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_684526f2fb62b5d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_68df3ca303fe808,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_6a7c3f51eeef395,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+qwen3vl8b,wild_6ac120a0328d636,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,wild_6c34dbbf386bdaf,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_6c547e0236c7d99,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_6c9951bea9d4c29,new964,Wikipedia wildlife,1,1,0,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,wild_6d16063d33a4a9b,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,wild_6d30c49c90027ef,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,wild_6d654c2d3073bef,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_6ef06d7c57962fc,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_6f0c77ad5d02955,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_6f5b933a5b59b82,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_6fc31517f30b916,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_6fdd438e819205f,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_731678808868d19,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_74780d6b5856c2d,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_774b5e1801859f6,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,wild_77e98698fe25554,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+qwen3vl8b,wild_78303895520d97f,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_79d27e0b597c820,new964,Wikipedia wildlife,3,1,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_79eb3c65b117662,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,0-4,0,0,0,0,0-4,0,0,0,0
+qwen3vl8b,wild_7afe179717886f4,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_7d3d0295c23190d,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_7daa89d1d08ab6a,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_7e5625b1e1e30bf,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_7e86a69b4994710,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_7e8e72b991abfcf,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_7eb6dc2c8fd51e1,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_7ee2872ec548af7,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,1-5,0,0,0,0,1-5,0,0,0,0
+qwen3vl8b,wild_7fd01d478b098c8,new964,Wikipedia wildlife,3,3,0,1.0,1,1,0,0-2,1,0,0,0,1-3,0,0,1,0
+qwen3vl8b,wild_8008d3bb0be82dc,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_8022d85b17cbf36,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_80ba9a5bf6cd4ff,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_80ed6990b772dbf,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_81767f883c5653b,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_84c8163f3297e5d,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_84fb5c04e1fecab,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_851a3d673c17161,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,3-5,0,0,1,0,3-5,0,0,1,0
+qwen3vl8b,wild_88510ce5727ea49,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+qwen3vl8b,wild_88c298e171f0c38,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_8a622e5ffde8f99,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_8ae222fd4aabcff,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_8ba124458e83dad,new964,Wikipedia wildlife,2,2,0,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_8c93c8b767da76b,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+qwen3vl8b,wild_8eb55d76bd912e7,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,0-2,0,0,0,0,0-2,0,0,0,0
+qwen3vl8b,wild_8ebd2bda5a5279d,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,2-4,0,0,1,0,2-4,0,0,1,0
+qwen3vl8b,wild_8f3a9495ebd3153,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_8f88b822665d734,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_902fe82d5dfa684,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_93475d8bd44aa13,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_93b76ee773623cd,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_9585cec109137dd,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+qwen3vl8b,wild_95d40cbe11b69c1,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_96899f512a21002,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-3,0,0,1,0,2-3,0,0,1,0
+qwen3vl8b,wild_99323f5a539b03b,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_9abf2d2a0793f63,new964,Wikipedia wildlife,2,2,1,0.01,1,0,0,0-2,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_9b41ed40a1f0139,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_9ccc7e5a825fe87,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_9dbde6f19b44748,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_9debe310d7b17a2,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_9e512ebf3f21960,new964,Wikipedia wildlife,1,1,0,0.1,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,wild_9ebd5007f3e0e18,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,wild_9ef0a955e697688,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,wild_9f41bfe2f55fb40,new964,Wikipedia wildlife,2,2,1,0.01,1,1,0,2-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_9f530eee696c9d0,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,wild_a14340260c3a8a6,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_a157b84791338ce,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_a2639e0a0291ad7,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_a30eefd7db0c7b8,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,3-4,0,0,1,0,3-4,0,0,1,0
+qwen3vl8b,wild_a3bb25c1849fc9c,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_a3db72ee69ce2d4,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,wild_a3fed3c6c7c569d,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+qwen3vl8b,wild_a405647fc804df3,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_a488176b610fad7,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+qwen3vl8b,wild_a4a6127d0989810,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-5,0,0,0,0,0-5,0,0,0,0
+qwen3vl8b,wild_a4b89a792aa69fa,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,0-1,0,0,0,0,0-1,0,0,0,0
+qwen3vl8b,wild_a7036eca78b8fdd,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_a82f06307b7c5bd,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_a8439d99ce8dad7,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_a8de5c6fb30bcb2,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_a90b3f70164adf1,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_a9a3dab125e301a,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_aa829fa5d3f3be9,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_ab073dc0938eeaf,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,wild_ab31709cc959220,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+qwen3vl8b,wild_ab325b3c30ea184,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_ab782b98ac496f3,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-5,0,0,0,0,0-5,0,0,0,0
+qwen3vl8b,wild_ac4ba1a082f5e0d,new964,Wikipedia wildlife,3,3,1,1.0,1,0,0,2-3,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_ad83ca1bc5517c3,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,0-2,0,0,0,0,0-2,0,0,0,0
+qwen3vl8b,wild_adf901638557a86,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_aead0369b2070c3,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_b0699a44b5e2e1c,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_b196c27c9404616,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_b267bae07fcda52,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_b36c5cc715e35a9,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_b507177c301742f,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_b621fccc75c8809,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_b6e7e8cd02554ff,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_b786d3c2c206c2d,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_b7ab1422bbeff3b,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_bac1ad45dcde10c,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,0-5,0,0,0,0,0-5,0,0,0,0
+qwen3vl8b,wild_bc02d5ff38564c0,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+qwen3vl8b,wild_bf4f7679af4da57,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,4-5,0,0,1,0,4-5,0,0,1,0
+qwen3vl8b,wild_bf7f000df32a899,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_c0ad05a4306f57e,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_c103bfdd3032222,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_c16099b5e04f2a2,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-4,0,0,0,0,0-4,0,0,0,0
+qwen3vl8b,wild_c2644a9f790375f,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+qwen3vl8b,wild_c34ef2a136c0ea4,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_c3581c7b5b430f1,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_c41635a6b9c2964,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_c46beb9f3b5f4a5,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_c480b4e503da1d3,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,wild_c54c720f6ca2cfd,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_c69ddc96189de6c,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_c720ac49b24c907,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_c7e38c64d640776,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_c7f242bd0517ae4,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_c7fa8ee00d7aa03,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_c9041e4927385d4,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+qwen3vl8b,wild_c986b0388a22c9d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_c9a2a91a2fb8424,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_ca542d2492a3ab1,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_cba05b10a463e3a,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+qwen3vl8b,wild_cbf3376c5329d2a,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_cc080090664da2d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_cc1d7dc6364d957,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+qwen3vl8b,wild_cc752e0fabc0a6c,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+qwen3vl8b,wild_cc9d6773ab29591,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_ccd8ed851601f83,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_cde13fc0ef3a243,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_ce940615f8857f2,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_cf7a9d667f74e95,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_d0ac7717067a7a6,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_d0ac9f10c71f051,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+qwen3vl8b,wild_d4907c2adbc6fdd,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_d5a893aec669b42,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_d6eb253ac44edd0,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,0-1,0,0,1,0,0-1,0,0,1,0
+qwen3vl8b,wild_d79e5109d8e5d34,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_d887dc6e3dff0e6,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_dad523a9905ee60,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+qwen3vl8b,wild_dbc3ec789603ce7,new964,Wikipedia wildlife,2,2,0,1.0,1,1,0,0-3,0,0,0,0,2-4,0,0,1,0
+qwen3vl8b,wild_dc778ad9fc6d22e,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+qwen3vl8b,wild_debf550ab6c8b3b,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_df47458c7b5dd07,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_dfbbb9987e49e93,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_e1b1a5e1f96ebd4,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_e39a6ea457796d2,new964,Wikipedia wildlife,2,2,1,0.01,1,0,0,3-4,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_e3c86ae79b8c3af,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_e518b4bbb60d624,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+qwen3vl8b,wild_e5daba4fb823367,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,0-3,0,0,1,0,0-3,0,0,1,0
+qwen3vl8b,wild_e81bb3d6c5d8a4c,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_e8480032cda74dd,new964,Wikipedia wildlife,3,3,0,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_e89d1aed6c53eab,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_e99977ab57eff88,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_ea5c01215d177d0,new964,Wikipedia wildlife,3,3,0,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_ea9f4c3fb864f0f,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_eac75de485e92ca,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_ec4debdad69fcff,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_ed9dd11dcb5aed3,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-4,0,0,1,0,0-4,0,0,1,0
+qwen3vl8b,wild_edfbc5809f313b7,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_eee9471a2c24c90,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_eef97387df79c4a,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_ef2316a419b619a,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_efd71b362d9abab,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_f01bd38f38062a2,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_f0576c5db5f6d08,new964,Wikipedia wildlife,3,3,1,0.01,1,0,0,2-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_f0c58dc7c2041a1,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_f0ce153bf5848ad,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_f130ee89519a9fa,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+qwen3vl8b,wild_f22e89f40cc7e58,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+qwen3vl8b,wild_f27e8aaf6806f68,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_f30b7113997e20d,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_f4e82af3adedba4,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+qwen3vl8b,wild_f51f3ef023b764e,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+qwen3vl8b,wild_f56ded2cb12f543,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+qwen3vl8b,wild_f59085b09f469fd,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_f6040dbbd3d9661,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+qwen3vl8b,wild_f62a20cf06c3822,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+qwen3vl8b,wild_f78935f0935a8a7,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_f965be206832150,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_f9990c72cbc6a55,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+qwen3vl8b,wild_fa339b9ca16f16b,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+qwen3vl8b,wild_fb17806432f4ae7,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,0-2,0,0,1,0,0-2,0,0,1,0
+qwen3vl8b,wild_fc20207bfb890a8,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,0-5,0,0,1,0,0-5,0,0,1,0
+qwen3vl8b,wild_fcaaf5dba81295a,new964,Wikipedia wildlife,2,2,1,0.01,1,0,0,0-5,1,1,0,0,3-5,1,1,0,0
+qwen3vl8b,wild_fcbc697d22eabe6,new964,Wikipedia wildlife,3,2,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+qwen3vl8b,wild_fccf88fb7c12251,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,0-5,0,0,0,0,0-5,0,0,0,0
+qwen3vl8b,wild_fcf44e97e41e0b5,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+qwen3vl8b,wild_fd2ddd8256dfa58,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+qwen3vl8b,wild_fd830ab16a5c401,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+qwen3vl8b,wild_ffcff4bc6dfe603,new964,Wikipedia wildlife,3,2,1,10.0,0,0,0,2-5,0,0,1,0,2-5,0,0,1,0
+qwen3vl8b,wild_fff10bcdbf0b042,new964,Wikipedia wildlife,3,3,0,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,apple_airpods_max1,official24,Apple,1,1,0,0.01,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,apple_airpods_pro2,official24,Apple,2,2,0,0.01,1,1,0,0-2,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,apple_ipad10,official24,Apple,1,1,0,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,apple_iphone14,official24,Apple,2,2,0,1.0,1,1,0,0-3,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,apple_iphone15,official24,Apple,1,1,0,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,apple_iphone16,official24,Apple,2,2,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,apple_macbookair_m2,official24,Apple,1,1,0,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,apple_watch9,official24,Apple,1,1,1,0.1,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,cma_101646,new964,Cleveland Museum of Art,3,1,1,1.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,cma_102578,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+smolvlm2_22b,cma_105933,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_106088,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,cma_107008,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,cma_108501,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_108541,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,cma_108544,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_108555,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,cma_109245,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+smolvlm2_22b,cma_110060,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,cma_110180,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_110565,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,cma_111435,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,cma_111702,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_112586,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,cma_112856,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_115067,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,cma_115405,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,cma_117028,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,cma_118663,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,cma_118679,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+smolvlm2_22b,cma_119326,new964,Cleveland Museum of Art,1,1,0,1.0,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,cma_121188,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,cma_121273,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_122323,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,cma_122344,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_122346,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,cma_122349,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,cma_122350,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,cma_122351,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_122920,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_123168,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,cma_123424,new964,Cleveland Museum of Art,2,2,1,1.0,1,1,0,2-5,1,0,0,0,1-5,1,1,0,0
+smolvlm2_22b,cma_123435,new964,Cleveland Museum of Art,2,2,1,0.01,1,1,0,3-5,1,0,0,0,2-5,1,1,0,0
+smolvlm2_22b,cma_124080,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_124256,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,2-5,1,0,0,0,1-5,1,1,0,0
+smolvlm2_22b,cma_124796,new964,Cleveland Museum of Art,3,2,1,0.1,1,1,0,2-4,1,1,0,0,1-4,0,0,0,0
+smolvlm2_22b,cma_125104,new964,Cleveland Museum of Art,2,2,1,10.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_125247,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,2-3,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_125249,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,cma_126219,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,cma_127571,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,cma_127572,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,cma_128285,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+smolvlm2_22b,cma_128363,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_128390,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,cma_128391,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,cma_128392,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_128394,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_128874,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,cma_129221,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,cma_129300,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_130391,new964,Cleveland Museum of Art,3,2,1,1.0,1,1,0,2-5,1,1,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_130392,new964,Cleveland Museum of Art,3,2,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,cma_130457,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,cma_131337,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_131819,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,cma_132616,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_134072,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_134951,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,cma_135173,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,cma_135214,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,cma_135265,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,cma_135310,new964,Cleveland Museum of Art,3,1,1,10.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,cma_135336,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,cma_135382,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,cma_135420,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_135428,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,cma_135515,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,cma_135539,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_135920,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_135931,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,cma_135964,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_136507,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,cma_136509,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_136680,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_136682,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,0-4,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,cma_136822,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,cma_136823,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_136899,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,cma_136911,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_136922,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,cma_137195,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,cma_137259,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+smolvlm2_22b,cma_138359,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,cma_138369,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+smolvlm2_22b,cma_139727,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_140408,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_140427,new964,Cleveland Museum of Art,1,1,0,10.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,cma_141639,new964,Cleveland Museum of Art,1,1,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,cma_141641,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,cma_141927,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,0-3,0,0,1,1,0-3,0,0,1,1
+smolvlm2_22b,cma_141929,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_141935,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,cma_142292,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_142298,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,cma_142311,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,cma_142470,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_142473,new964,Cleveland Museum of Art,2,2,0,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,cma_142559,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,0-4,1,0,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_142664,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,cma_142716,new964,Cleveland Museum of Art,3,1,1,0.01,0,0,0,0-1,0,0,0,0,0-1,0,0,0,0
+smolvlm2_22b,cma_142741,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,1-2,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_142744,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,cma_142745,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,cma_142769,new964,Cleveland Museum of Art,2,1,1,10.0,0,0,0,2-3,0,0,0,0,2-3,0,0,0,0
+smolvlm2_22b,cma_142792,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,cma_143278,new964,Cleveland Museum of Art,2,1,1,10.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_143761,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,cma_143772,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,cma_144216,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,cma_144303,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_144743,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,cma_144967,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,cma_145452,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_145463,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_146143,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,cma_147017,new964,Cleveland Museum of Art,3,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_147020,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,cma_147479,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-4,0,0,0,1,2-4,0,0,0,1
+smolvlm2_22b,cma_148753,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_149105,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_149108,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_149386,new964,Cleveland Museum of Art,1,1,0,1.0,0,0,0,2-5,0,0,1,1,2-5,0,0,1,1
+smolvlm2_22b,cma_149791,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_150156,new964,Cleveland Museum of Art,2,2,1,0.01,1,1,0,4-5,0,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_150158,new964,Cleveland Museum of Art,1,1,0,1.0,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,cma_150159,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,cma_150693,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,cma_150718,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,cma_150955,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,cma_152006,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_152263,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_153603,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,cma_155626,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,cma_155783,new964,Cleveland Museum of Art,3,3,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,cma_155822,new964,Cleveland Museum of Art,1,1,1,0.1,0,0,0,2-3,0,0,0,0,2-3,0,0,0,0
+smolvlm2_22b,cma_155860,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,cma_156420,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,cma_157331,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_160289,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,cma_162623,new964,Cleveland Museum of Art,3,3,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,cma_163043,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_163448,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_165186,new964,Cleveland Museum of Art,3,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_169187,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,cma_170082,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,cma_171296,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,cma_172815,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,cma_172828,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_174043,new964,Cleveland Museum of Art,2,2,1,0.1,1,1,0,2-4,1,0,0,0,2-3,1,1,0,0
+smolvlm2_22b,cma_294155,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_302209,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,cma_307326,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_376229,new964,Cleveland Museum of Art,2,1,1,1.0,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,cma_543981,new964,Cleveland Museum of Art,2,2,1,1.0,1,1,0,2-5,0,0,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_78982,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,cma_81391,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_86491,new964,Cleveland Museum of Art,2,1,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,cma_92844,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_92936,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,cma_92937,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,cma_93014,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,cma_93015,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,cma_93234,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,cma_94966,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+smolvlm2_22b,cma_94979,new964,Cleveland Museum of Art,1,1,0,1.0,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,cma_95259,new964,Cleveland Museum of Art,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_95265,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,cma_96175,new964,Cleveland Museum of Art,2,2,1,0.01,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,cma_97157,new964,Cleveland Museum of Art,3,3,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,cma_97797,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,0-1,1,1,0,0,0-1,1,1,0,0
+smolvlm2_22b,cma_97971,new964,Cleveland Museum of Art,1,1,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_97997,new964,Cleveland Museum of Art,2,1,1,0.1,0,0,0,0-3,0,0,1,1,0-3,0,0,1,1
+smolvlm2_22b,cma_98627,new964,Cleveland Museum of Art,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,cma_99443,new964,Cleveland Museum of Art,1,1,0,1.0,0,0,0,2-3,0,0,0,0,2-3,0,0,0,0
+smolvlm2_22b,geo_albania,new964,Wikipedia geography,3,1,1,10.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,geo_argentina,new964,Wikipedia geography,2,2,1,10.0,1,1,0,3-5,0,0,0,1,4-5,1,0,0,0
+smolvlm2_22b,geo_armenia,new964,Wikipedia geography,3,3,0,10.0,0,0,0,2-5,0,0,1,1,2-5,0,0,1,1
+smolvlm2_22b,geo_austria,new964,Wikipedia geography,3,1,1,10.0,0,0,1,0-5,0,0,0,0,0-5,0,0,0,0
+smolvlm2_22b,geo_bhutan,new964,Wikipedia geography,3,3,0,10.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,geo_brazil,new964,Wikipedia geography,1,1,0,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,geo_canada,new964,Wikipedia geography,2,2,0,1.0,0,0,0,0-2,0,0,0,1,0-2,0,0,0,1
+smolvlm2_22b,geo_china,new964,Wikipedia geography,3,3,1,10.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,geo_colombia,new964,Wikipedia geography,2,2,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,geo_costa_rica,new964,Wikipedia geography,4,4,1,10.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,geo_cuba,new964,Wikipedia geography,2,2,1,1.0,0,0,1,0-5,0,0,0,1,0-5,0,0,0,1
+smolvlm2_22b,geo_cyprus,new964,Wikipedia geography,3,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,geo_denmark,new964,Wikipedia geography,3,1,1,10.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,geo_ethiopia,new964,Wikipedia geography,2,2,1,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,geo_france,new964,Wikipedia geography,1,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,geo_greece,new964,Wikipedia geography,2,1,1,10.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,geo_honduras,new964,Wikipedia geography,2,1,1,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,geo_hungary,new964,Wikipedia geography,3,1,1,10.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,geo_iceland,new964,Wikipedia geography,3,3,1,1.0,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,geo_india,new964,Wikipedia geography,1,1,0,0.01,0,0,0,1-3,0,0,0,1,1-3,0,0,0,1
+smolvlm2_22b,geo_japan,new964,Wikipedia geography,2,2,1,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,geo_jordan,new964,Wikipedia geography,3,2,1,10.0,0,0,0,0-5,0,0,0,1,0-5,0,0,0,1
+smolvlm2_22b,geo_laos,new964,Wikipedia geography,3,3,1,10.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,geo_lithuania,new964,Wikipedia geography,2,2,1,10.0,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,geo_madagascar,new964,Wikipedia geography,2,1,1,10.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,geo_morocco,new964,Wikipedia geography,3,1,1,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,geo_oman,new964,Wikipedia geography,3,1,1,10.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,geo_philippines,new964,Wikipedia geography,1,1,1,1.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,geo_portugal,new964,Wikipedia geography,2,2,0,10.0,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,geo_qatar,new964,Wikipedia geography,3,3,0,10.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,geo_senegal,new964,Wikipedia geography,3,2,1,10.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,geo_serbia,new964,Wikipedia geography,3,1,1,10.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,geo_south_korea,new964,Wikipedia geography,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,geo_spain,new964,Wikipedia geography,4,4,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,geo_sweden,new964,Wikipedia geography,2,2,0,1.0,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,geo_turkey,new964,Wikipedia geography,3,2,1,10.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,geo_united_states,new964,Wikipedia geography,2,2,1,1.0,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,geo_uruguay,new964,Wikipedia geography,3,1,1,10.0,0,0,0,0-5,0,0,0,1,0-5,0,0,0,1
+smolvlm2_22b,geo_venezuela,new964,Wikipedia geography,3,2,1,10.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,geo_zambia,new964,Wikipedia geography,3,1,1,10.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,hubble_heic0206c,new964,ESA/Hubble,1,1,1,1.0,0,0,0,0-5,0,0,0,1,0-5,0,0,0,1
+smolvlm2_22b,hubble_heic0502a,new964,ESA/Hubble,1,1,1,1.0,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,hubble_heic0515a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,hubble_heic0814d,new964,ESA/Hubble,2,1,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,hubble_heic0822b,new964,ESA/Hubble,2,1,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,hubble_heic0912a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,hubble_heic1104a,new964,ESA/Hubble,1,1,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,hubble_heic1105a,new964,ESA/Hubble,2,2,1,1.0,0,0,1,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,hubble_heic1215a,new964,ESA/Hubble,1,1,1,0.01,0,0,1,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,hubble_heic1310a,new964,ESA/Hubble,1,1,1,0.1,0,0,1,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,hubble_heic1401a,new964,ESA/Hubble,1,1,1,0.1,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,hubble_heic1509c,new964,ESA/Hubble,1,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,hubble_heic1509f,new964,ESA/Hubble,1,1,1,0.1,0,0,1,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,hubble_heic1709a,new964,ESA/Hubble,3,3,1,0.01,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,hubble_heic1920c,new964,ESA/Hubble,3,3,0,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,hubble_heic2018b,new964,ESA/Hubble,2,1,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,hubble_heic2310a,new964,ESA/Hubble,1,1,1,0.1,0,0,1,2-4,0,0,0,1,2-4,0,0,0,1
+smolvlm2_22b,hubble_heic2507a,new964,ESA/Hubble,1,1,1,0.1,0,0,1,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,hubble_heic2607a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,hubble_opo2506,new964,ESA/Hubble,2,1,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,hubble_opo9828a,new964,ESA/Hubble,2,2,1,0.1,0,0,1,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,hubble_opo9940a,new964,ESA/Hubble,2,2,0,1.0,0,0,0,1-3,1,1,0,0,1-3,1,1,0,0
+smolvlm2_22b,hubble_potm2608a,new964,ESA/Hubble,1,1,1,0.1,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,hubble_potm2611a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,hubble_potw1020a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,hubble_potw1402a,new964,ESA/Hubble,1,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,hubble_potw1441a,new964,ESA/Hubble,2,2,0,1.0,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+smolvlm2_22b,hubble_potw1448a,new964,ESA/Hubble,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,hubble_potw1449a,new964,ESA/Hubble,1,1,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,hubble_potw1540a,new964,ESA/Hubble,2,1,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,hubble_potw1629a,new964,ESA/Hubble,1,1,1,0.01,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,hubble_potw1724a,new964,ESA/Hubble,1,1,1,0.1,0,0,1,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,hubble_potw1747a,new964,ESA/Hubble,1,1,1,1.0,0,0,1,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,hubble_potw1752a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,hubble_potw1822a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,hubble_potw1901a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,hubble_potw2031a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,hubble_potw2034a,new964,ESA/Hubble,2,2,0,1.0,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,hubble_potw2223a,new964,ESA/Hubble,2,2,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,hubble_potw2224a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,hubble_potw2234a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,0-1,0,0,0,1,0-1,0,0,0,1
+smolvlm2_22b,hubble_potw2252a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,hubble_potw2309a,new964,ESA/Hubble,2,2,1,1.0,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,hubble_potw2311a,new964,ESA/Hubble,1,1,1,0.01,0,0,1,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,hubble_potw2313a,new964,ESA/Hubble,2,1,1,0.1,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,hubble_potw2323a,new964,ESA/Hubble,2,2,1,1.0,0,0,0,0-2,0,0,1,1,0-2,0,0,1,1
+smolvlm2_22b,hubble_potw2343a,new964,ESA/Hubble,2,2,1,0.1,0,0,1,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,hubble_potw2429a,new964,ESA/Hubble,1,1,1,0.01,0,0,1,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,hubble_potw2440a,new964,ESA/Hubble,1,1,0,1.0,0,0,1,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,hubble_potw2444a,new964,ESA/Hubble,2,2,1,0.1,1,1,0,1-4,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,hubble_potw2508a,new964,ESA/Hubble,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,hubble_potw2516a,new964,ESA/Hubble,1,1,1,0.01,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,hubble_potw2520a,new964,ESA/Hubble,2,2,1,1.0,1,1,0,4-5,0,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,hubble_potw2528a,new964,ESA/Hubble,2,1,1,0.1,0,0,1,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,hubble_potw2537a,new964,ESA/Hubble,2,2,0,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,hubble_potw2542a,new964,ESA/Hubble,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nasa_cassini,official24,NASA,3,1,1,10.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nasa_curiosity,official24,NASA,3,3,0,1.0,0,0,1,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nasa_europa_clipper,official24,NASA,2,2,0,0.1,1,1,0,0-3,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nasa_juno,official24,NASA,1,1,0,1.0,0,0,1,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,nasa_new_horizons,official24,NASA,1,1,0,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,nasa_perseverance,official24,NASA,2,2,0,1.0,1,1,0,1-3,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nasa_psyche,official24,NASA,2,2,0,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,nasa_webb_mirrors,official24,NASA,3,3,0,10.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nih_celiac,official24,NIH/NIDDK,1,1,0,10.0,0,0,0,0-5,0,0,0,1,0-5,0,0,0,1
+smolvlm2_22b,nih_constipation,official24,NIH/NIDDK,2,2,0,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nih_diabetes_overview,official24,NIH/NIDDK,1,1,0,10.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,nih_gallstones,official24,NIH/NIDDK,2,2,0,1.0,0,0,0,1-2,1,1,0,0,1-2,1,1,0,0
+smolvlm2_22b,nih_gerd,official24,NIH/NIDDK,1,1,0,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,nih_kidney_nephrons,official24,NIH/NIDDK,1,1,0,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nih_lactose,official24,NIH/NIDDK,1,1,0,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nih_peptic_ulcers,official24,NIH/NIDDK,3,3,0,1.0,1,1,0,2-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_1000,new964,Nobel Prize,3,3,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_1002,new964,Nobel Prize,2,2,0,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,nobel_1005,new964,Nobel Prize,3,3,1,0.01,1,1,0,2-4,0,0,0,0,1-4,1,1,0,0
+smolvlm2_22b,nobel_1008,new964,Nobel Prize,2,2,1,0.01,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_1012,new964,Nobel Prize,1,1,1,1.0,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,nobel_1015,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_1016,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,nobel_1021,new964,Nobel Prize,2,1,1,0.1,0,0,1,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,nobel_1023,new964,Nobel Prize,1,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_1024,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_1028,new964,Nobel Prize,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_1030,new964,Nobel Prize,1,1,1,0.01,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_1033,new964,Nobel Prize,3,3,1,1.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_1035,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,nobel_1036,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_1038,new964,Nobel Prize,1,1,0,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_104,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,nobel_1040,new964,Nobel Prize,1,1,1,1.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_1041,new964,Nobel Prize,1,1,1,0.1,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_1044,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_1046,new964,Nobel Prize,1,1,1,1.0,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_1049,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_105,new964,Nobel Prize,3,3,0,1.0,0,0,0,2-3,0,0,1,1,2-3,0,0,1,1
+smolvlm2_22b,nobel_1056,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_106,new964,Nobel Prize,2,1,1,1.0,0,0,1,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_111,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_112,new964,Nobel Prize,3,3,1,10.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_115,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_118,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_119,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,nobel_122,new964,Nobel Prize,1,1,1,10.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_123,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_126,new964,Nobel Prize,2,2,0,10.0,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_129,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_133,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-2,0,0,1,1,0-2,0,0,1,1
+smolvlm2_22b,nobel_140,new964,Nobel Prize,1,1,0,10.0,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+smolvlm2_22b,nobel_147,new964,Nobel Prize,1,1,0,1.0,0,0,1,1-5,0,0,0,0,1-5,0,0,0,0
+smolvlm2_22b,nobel_149,new964,Nobel Prize,1,1,0,1.0,0,0,0,0-2,0,0,0,0,0-2,0,0,0,0
+smolvlm2_22b,nobel_153,new964,Nobel Prize,1,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_154,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,nobel_155,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_167,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,nobel_168,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_169,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_174,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_176,new964,Nobel Prize,3,3,1,1.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_178,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_181,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_183,new964,Nobel Prize,2,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_184,new964,Nobel Prize,1,1,0,1.0,0,0,0,1-2,0,0,1,1,1-2,0,0,1,1
+smolvlm2_22b,nobel_186,new964,Nobel Prize,1,1,1,0.01,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,nobel_191,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-3,1,1,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_192,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_195,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_198,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_199,new964,Nobel Prize,3,3,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_20,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_202,new964,Nobel Prize,4,4,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_203,new964,Nobel Prize,1,1,1,1.0,0,0,1,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_206,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_208,new964,Nobel Prize,1,1,1,0.01,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_21,new964,Nobel Prize,2,2,0,10.0,0,0,0,0-1,0,0,0,0,0-1,0,0,0,0
+smolvlm2_22b,nobel_210,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_212,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_214,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_216,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_218,new964,Nobel Prize,1,1,1,1.0,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_219,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_223,new964,Nobel Prize,1,1,1,0.1,0,0,1,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_229,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_231,new964,Nobel Prize,3,3,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,nobel_234,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_235,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,nobel_238,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,nobel_240,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_241,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_243,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-2,0,0,0,0,0-2,0,0,0,0
+smolvlm2_22b,nobel_245,new964,Nobel Prize,1,1,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_247,new964,Nobel Prize,2,2,1,1.0,0,0,1,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_25,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,nobel_250,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_26,new964,Nobel Prize,2,2,1,10.0,1,1,0,1-4,1,1,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_260,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,nobel_261,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_262,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_268,new964,Nobel Prize,2,2,1,1.0,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_27,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_270,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_271,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,nobel_273,new964,Nobel Prize,3,3,0,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,nobel_279,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_281,new964,Nobel Prize,1,1,0,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,nobel_283,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_287,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_288,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_289,new964,Nobel Prize,1,1,1,0.01,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,nobel_290,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_294,new964,Nobel Prize,1,1,1,1.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_297,new964,Nobel Prize,2,2,1,10.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_300,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,nobel_301,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,nobel_302,new964,Nobel Prize,1,1,0,1.0,0,0,1,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_303,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,nobel_304,new964,Nobel Prize,2,2,0,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,nobel_306,new964,Nobel Prize,1,1,1,10.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_309,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_31,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_314,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_319,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_32,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,nobel_320,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_322,new964,Nobel Prize,2,2,1,1.0,1,1,0,3-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_326,new964,Nobel Prize,2,2,0,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_33,new964,Nobel Prize,1,1,1,1.0,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,nobel_335,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_336,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,nobel_347,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_348,new964,Nobel Prize,2,2,1,1.0,1,1,0,0-2,1,0,0,0,0-4,0,0,1,1
+smolvlm2_22b,nobel_349,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_350,new964,Nobel Prize,2,2,1,1.0,1,1,0,4-5,1,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_355,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,nobel_357,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_360,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_369,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_37,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_373,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,nobel_377,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_380,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_383,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,nobel_385,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,nobel_387,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_39,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,nobel_391,new964,Nobel Prize,3,2,1,10.0,1,1,0,0-3,0,0,1,1,0-4,1,0,0,0
+smolvlm2_22b,nobel_392,new964,Nobel Prize,4,4,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_394,new964,Nobel Prize,1,1,1,1.0,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_396,new964,Nobel Prize,2,2,0,1.0,0,0,1,2-4,0,0,0,1,2-4,0,0,0,1
+smolvlm2_22b,nobel_397,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_398,new964,Nobel Prize,1,1,1,1.0,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,nobel_399,new964,Nobel Prize,1,1,1,0.01,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_4,new964,Nobel Prize,1,1,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_400,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_402,new964,Nobel Prize,2,2,1,10.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_405,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_406,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,nobel_41,new964,Nobel Prize,2,2,0,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_411,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_412,new964,Nobel Prize,2,2,0,10.0,0,0,0,0-2,0,0,1,1,0-2,0,0,1,1
+smolvlm2_22b,nobel_413,new964,Nobel Prize,3,1,1,1.0,0,0,1,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_417,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_418,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,nobel_421,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,nobel_423,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_426,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_428,new964,Nobel Prize,2,2,1,1.0,1,1,0,0-5,1,0,0,0,1-5,1,1,0,0
+smolvlm2_22b,nobel_43,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_434,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_440,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-2,0,0,1,1,1-2,0,0,1,1
+smolvlm2_22b,nobel_442,new964,Nobel Prize,1,1,0,10.0,0,0,0,2-4,0,0,1,1,2-4,0,0,1,1
+smolvlm2_22b,nobel_443,new964,Nobel Prize,1,1,1,1.0,0,0,0,3-4,0,0,1,1,3-4,0,0,1,1
+smolvlm2_22b,nobel_444,new964,Nobel Prize,3,3,1,0.1,1,1,0,2-3,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_449,new964,Nobel Prize,1,1,0,1.0,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+smolvlm2_22b,nobel_45,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_451,new964,Nobel Prize,1,1,1,1.0,0,0,1,1-4,0,0,1,1,1-4,0,0,1,1
+smolvlm2_22b,nobel_452,new964,Nobel Prize,1,1,1,0.01,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_453,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_454,new964,Nobel Prize,2,2,1,1.0,0,0,1,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,nobel_455,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,nobel_457,new964,Nobel Prize,1,1,1,1.0,0,0,1,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_46,new964,Nobel Prize,2,2,0,1.0,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_460,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_465,new964,Nobel Prize,2,2,1,1.0,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_47,new964,Nobel Prize,2,2,1,1.0,0,0,1,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_471,new964,Nobel Prize,2,2,1,0.01,1,1,0,1-2,1,0,0,0,2-5,1,1,0,0
+smolvlm2_22b,nobel_472,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,0,0,1,1,3-5,0,0,1,1
+smolvlm2_22b,nobel_475,new964,Nobel Prize,1,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_476,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,nobel_478,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_479,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_484,new964,Nobel Prize,3,3,0,1.0,0,0,0,1-5,0,0,0,0,1-5,0,0,0,0
+smolvlm2_22b,nobel_485,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_489,new964,Nobel Prize,2,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_491,new964,Nobel Prize,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_492,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_494,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_496,new964,Nobel Prize,3,3,1,10.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_497,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_499,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,0,0,1,1,2-4,0,0,1,1
+smolvlm2_22b,nobel_50,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,nobel_501,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,nobel_502,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,nobel_506,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_511,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,nobel_513,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_518,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_52,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-3,0,0,0,1,2-3,0,0,0,1
+smolvlm2_22b,nobel_520,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_530,new964,Nobel Prize,1,1,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,nobel_533,new964,Nobel Prize,1,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_54,new964,Nobel Prize,2,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_543,new964,Nobel Prize,4,4,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_546,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_55,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,nobel_553,new964,Nobel Prize,1,1,1,10.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_555,new964,Nobel Prize,2,2,1,0.1,1,1,0,4-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_556,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_563,new964,Nobel Prize,2,2,1,0.01,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_569,new964,Nobel Prize,1,1,0,1.0,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,nobel_575,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,0,0,1,1,2-4,0,0,1,1
+smolvlm2_22b,nobel_576,new964,Nobel Prize,1,1,1,1.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_578,new964,Nobel Prize,1,1,1,0.01,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_579,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,nobel_581,new964,Nobel Prize,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_584,new964,Nobel Prize,2,1,1,10.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_588,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_59,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+smolvlm2_22b,nobel_594,new964,Nobel Prize,3,3,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_60,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_600,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-5,0,0,1,1,2-5,0,0,1,1
+smolvlm2_22b,nobel_602,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,1,1,0,0,4-5,1,1,0,0
+smolvlm2_22b,nobel_605,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,nobel_610,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_613,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,nobel_615,new964,Nobel Prize,1,1,1,1.0,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_617,new964,Nobel Prize,2,2,1,10.0,1,1,0,0-3,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_618,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,nobel_619,new964,Nobel Prize,2,2,1,1.0,1,1,0,3-5,0,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_62,new964,Nobel Prize,4,4,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_620,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,nobel_623,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,nobel_626,new964,Nobel Prize,2,1,1,10.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_631,new964,Nobel Prize,3,3,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_634,new964,Nobel Prize,1,1,1,10.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_638,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_647,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_65,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,nobel_651,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_653,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_654,new964,Nobel Prize,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_655,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_658,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_664,new964,Nobel Prize,1,1,1,1.0,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_671,new964,Nobel Prize,3,3,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_673,new964,Nobel Prize,2,2,1,1.0,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_674,new964,Nobel Prize,1,1,0,0.1,0,0,0,0-4,0,0,0,0,0-4,0,0,0,0
+smolvlm2_22b,nobel_68,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-2,0,0,1,1,1-2,0,0,1,1
+smolvlm2_22b,nobel_680,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,nobel_682,new964,Nobel Prize,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_683,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_684,new964,Nobel Prize,2,2,1,1.0,1,1,0,1-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_685,new964,Nobel Prize,1,1,1,10.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,nobel_690,new964,Nobel Prize,2,2,1,1.0,1,1,1,2-4,0,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_692,new964,Nobel Prize,1,1,0,10.0,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_696,new964,Nobel Prize,1,1,1,1.0,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_702,new964,Nobel Prize,3,3,1,10.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_707,new964,Nobel Prize,1,1,1,1.0,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_718,new964,Nobel Prize,3,3,1,0.01,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,nobel_720,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_721,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_722,new964,Nobel Prize,1,1,0,1.0,0,0,0,2-3,0,0,0,1,2-3,0,0,0,1
+smolvlm2_22b,nobel_727,new964,Nobel Prize,2,2,1,1.0,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_730,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_731,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_732,new964,Nobel Prize,1,1,1,0.01,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,nobel_734,new964,Nobel Prize,3,3,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_737,new964,Nobel Prize,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_739,new964,Nobel Prize,1,1,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_74,new964,Nobel Prize,2,1,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_741,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_745,new964,Nobel Prize,2,2,0,10.0,1,1,0,0-3,0,0,0,1,2-3,0,0,0,0
+smolvlm2_22b,nobel_749,new964,Nobel Prize,2,2,1,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,nobel_750,new964,Nobel Prize,3,2,1,10.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_752,new964,Nobel Prize,2,2,0,10.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,nobel_760,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_767,new964,Nobel Prize,2,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_769,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_770,new964,Nobel Prize,2,2,0,1.0,0,0,0,0-4,0,0,0,0,0-4,0,0,0,0
+smolvlm2_22b,nobel_771,new964,Nobel Prize,2,2,1,1.0,0,0,1,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_772,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_773,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_779,new964,Nobel Prize,4,4,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_79,new964,Nobel Prize,3,3,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_792,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_794,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,nobel_796,new964,Nobel Prize,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_800,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_803,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_807,new964,Nobel Prize,2,2,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_809,new964,Nobel Prize,1,1,0,1.0,0,0,1,1-4,0,0,1,1,1-4,0,0,1,1
+smolvlm2_22b,nobel_811,new964,Nobel Prize,1,1,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_814,new964,Nobel Prize,2,2,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_815,new964,Nobel Prize,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_82,new964,Nobel Prize,1,1,1,1.0,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_821,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_822,new964,Nobel Prize,1,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_827,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_828,new964,Nobel Prize,1,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_833,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,nobel_837,new964,Nobel Prize,2,2,1,0.01,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_838,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_84,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,nobel_840,new964,Nobel Prize,3,2,1,1.0,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_841,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,nobel_843,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_844,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_846,new964,Nobel Prize,1,1,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_851,new964,Nobel Prize,2,2,1,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_855,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,nobel_857,new964,Nobel Prize,1,1,1,0.01,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,nobel_86,new964,Nobel Prize,2,2,0,1.0,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,nobel_863,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,nobel_865,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_866,new964,Nobel Prize,2,2,1,1.0,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_868,new964,Nobel Prize,1,1,1,0.01,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,nobel_87,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_872,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_874,new964,Nobel Prize,3,3,0,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_878,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_879,new964,Nobel Prize,1,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_882,new964,Nobel Prize,3,3,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,nobel_883,new964,Nobel Prize,1,1,1,1.0,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,nobel_884,new964,Nobel Prize,2,2,0,10.0,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,nobel_887,new964,Nobel Prize,2,2,0,10.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_888,new964,Nobel Prize,3,3,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,nobel_890,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,nobel_894,new964,Nobel Prize,1,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_9,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_906,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_907,new964,Nobel Prize,2,2,1,1.0,0,0,1,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_91,new964,Nobel Prize,3,3,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_910,new964,Nobel Prize,2,2,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,nobel_913,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,nobel_914,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_917,new964,Nobel Prize,2,2,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_918,new964,Nobel Prize,2,1,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_919,new964,Nobel Prize,3,3,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_921,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_927,new964,Nobel Prize,1,1,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_931,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_933,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_938,new964,Nobel Prize,2,2,0,1.0,1,1,0,1-5,0,0,0,0,2-5,0,0,0,1
+smolvlm2_22b,nobel_939,new964,Nobel Prize,2,2,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_940,new964,Nobel Prize,2,2,1,0.01,1,1,0,4-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_941,new964,Nobel Prize,1,1,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,nobel_945,new964,Nobel Prize,2,2,1,0.1,1,1,0,2-3,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,nobel_949,new964,Nobel Prize,2,2,1,0.1,0,0,1,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,nobel_95,new964,Nobel Prize,2,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_958,new964,Nobel Prize,1,1,1,0.1,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_960,new964,Nobel Prize,3,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_962,new964,Nobel Prize,1,1,1,0.01,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_964,new964,Nobel Prize,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_968,new964,Nobel Prize,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,nobel_970,new964,Nobel Prize,1,1,0,10.0,0,0,0,1-4,0,0,0,1,1-4,0,0,0,1
+smolvlm2_22b,nobel_972,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,nobel_975,new964,Nobel Prize,2,2,0,1.0,0,0,0,2-3,0,0,1,1,2-3,0,0,1,1
+smolvlm2_22b,nobel_976,new964,Nobel Prize,3,3,0,1.0,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,nobel_978,new964,Nobel Prize,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,nobel_982,new964,Nobel Prize,1,1,1,0.01,0,0,1,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,nobel_983,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,nobel_985,new964,Nobel Prize,3,3,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,nobel_986,new964,Nobel Prize,2,2,1,1.0,1,1,0,4-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,nobel_987,new964,Nobel Prize,1,1,0,1.0,0,0,0,0-3,0,0,0,0,0-3,0,0,0,0
+smolvlm2_22b,nobel_988,new964,Nobel Prize,1,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,nobel_99,new964,Nobel Prize,3,3,0,10.0,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,nobel_990,new964,Nobel Prize,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,nobel_993,new964,Nobel Prize,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,rw_aspirin,wiki12,health,1,1,1,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,rw_insulin,wiki12,health,1,1,0,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,rw_ipad10,wiki12,product,3,3,0,0.01,1,1,0,0-3,0,0,0,1,0-1,1,0,0,0
+smolvlm2_22b,rw_iss,wiki12,technology,1,1,1,0.1,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,rw_kepler,wiki12,technology,2,2,0,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,rw_mars2020,wiki12,technology,1,1,0,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,rw_model3,wiki12,product,1,1,0,1.0,0,0,1,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,rw_penicillin,wiki12,health,1,1,0,10.0,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,rw_switch,wiki12,product,2,2,0,0.01,1,1,0,0-3,1,0,0,0,0-2,0,0,1,1
+smolvlm2_22b,rw_vitamind,wiki12,health,2,2,1,10.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,rw_voyager1,wiki12,technology,3,3,0,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,rw_xboxseries,wiki12,product,1,1,0,0.1,0,0,0,0-2,0,0,0,1,0-2,0,0,0,1
+smolvlm2_22b,wild_00fd3fc07ce3e41,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_039a98ee54d2b48,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,wild_043324f339b63a9,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_0445515bae06e45,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_0480724624270be,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,4-5,0,0,1,1,4-5,0,0,1,1
+smolvlm2_22b,wild_05ba195e7322d6f,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,wild_05dcc010752b513,new964,Wikipedia wildlife,1,1,1,0.1,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_05ddb0939df5b84,new964,Wikipedia wildlife,2,2,1,0.1,1,0,0,2-3,0,0,0,1,0-2,0,0,0,1
+smolvlm2_22b,wild_074bd8ca7cd20ba,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_077bedb9f947aa5,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,wild_0a68d0db52777f8,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_0ad4e358bfcd791,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_0b5bb96a80349c8,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_0b6a9b71443c2f4,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_0bc6f64eb576378,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,wild_0d96ecad465259c,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_0e90182c361ffab,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_0f3143b81d66917,new964,Wikipedia wildlife,2,2,1,1.0,0,0,1,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_0fa2d69a9f7b055,new964,Wikipedia wildlife,2,1,1,0.1,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_107a6c6c888a709,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_12f08e027e572d0,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_149ab3ae7e9576c,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-3,0,0,0,1,1-3,0,0,0,1
+smolvlm2_22b,wild_154ed25dc1ec71c,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_15dec8b68e9505d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_1776c156caf1722,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,wild_17ff5748acb6468,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_187e5c294006abe,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_190fccaa45d0dc1,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,wild_195d9da370003c6,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_1ad37ea4a580272,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_1b1838b98e311cd,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_1bcd72e6072a42a,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_1bf00e1f16614b8,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_1ca52a6bb73a9a5,new964,Wikipedia wildlife,1,1,1,10.0,0,0,1,2-4,1,1,0,0,2-4,1,1,0,0
+smolvlm2_22b,wild_1cba970edfafb62,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_1cffb23dbf6b4de,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_1d225ae3d870af7,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_1e472e92ff3adde,new964,Wikipedia wildlife,3,3,0,0.1,1,1,1,4-5,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_1edf37235fad140,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_1f1c13260b23424,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_1f99f7269f3d8b3,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_2098aca4a0103c7,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_215ec815a17f0d4,new964,Wikipedia wildlife,2,2,1,0.1,1,1,0,0-2,1,1,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_2299446a7b771bf,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_23fb4dac22399a3,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_241c029bc56a1a1,new964,Wikipedia wildlife,1,1,1,0.1,0,0,1,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_268c7a8da1d9c2f,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,1-4,0,0,0,1,1-4,0,0,0,1
+smolvlm2_22b,wild_2799bd16ac2da3d,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,wild_27c02e2552edda4,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+smolvlm2_22b,wild_27dccc15f144917,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,wild_2abe350fa425b2e,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,wild_2b0b40646de2dd4,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_2b19a405d53d09f,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,wild_2b28053a00f7228,new964,Wikipedia wildlife,1,1,1,10.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_2b283c04debde08,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_2c3d998821fb985,new964,Wikipedia wildlife,3,3,0,10.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_2cd42e5ebcc2b9a,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,wild_2d7ede60a12372e,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_2e08b961f79696d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_2e1259eb49b1b97,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_300a45e7450c735,new964,Wikipedia wildlife,2,2,1,0.1,1,1,0,1-2,1,0,0,0,1-3,0,0,1,1
+smolvlm2_22b,wild_31452942dffb33a,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,2-3,0,0,0,1,2-3,0,0,0,1
+smolvlm2_22b,wild_31b1e6db847e8ee,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_331808dbde0f5da,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_3367b9e0a0bb79c,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_33ee71ca86f275a,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_341d748395c796c,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_342a232bb6006af,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_348ea47fea07f90,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_34c5c1ddcad1d9a,new964,Wikipedia wildlife,2,2,1,0.1,0,0,1,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_3558902bd634731,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_359544f777735f0,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_359ca5eb295a9ac,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,wild_35cd5b5ae1dd65e,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,2-4,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_3766be4ed778776,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_37a4189cc56603d,new964,Wikipedia wildlife,2,1,1,10.0,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_392c795f05779e1,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,wild_394fed19a138078,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,1-3,0,0,0,1,1-3,0,0,0,1
+smolvlm2_22b,wild_39b5d765fd83514,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,wild_3a5704f5b63d6c2,new964,Wikipedia wildlife,1,1,1,1.0,0,0,1,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_3a7e5263a211179,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,2-5,0,0,1,1,2-5,0,0,1,1
+smolvlm2_22b,wild_3ae1c18637c559e,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,wild_3b96c34d1afc108,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_3d17c18a631ce4f,new964,Wikipedia wildlife,4,3,1,10.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_3ef01494e872c0f,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_3f0c125b79c5eee,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_3f58ffdf38a07e6,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,wild_40716440147e8d6,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_40ee8799b240e07,new964,Wikipedia wildlife,2,2,1,10.0,1,1,0,3-5,1,1,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_425d0ba16530e85,new964,Wikipedia wildlife,2,2,1,0.01,1,0,0,3-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_4295ccaca364982,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_4356cd9a01572b5,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-3,0,0,0,1,2-3,0,0,0,1
+smolvlm2_22b,wild_43f0026b3b97987,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_4414ec1e838a457,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_46cc0998156ab21,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_483eb11a05f9b9d,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_4848258f80320cc,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_498ec3336038329,new964,Wikipedia wildlife,1,1,1,10.0,0,0,0,4-5,0,0,1,1,4-5,0,0,1,1
+smolvlm2_22b,wild_49a8c863783b228,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,4-5,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_4a1e3c91c0db2df,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_4a6870c3a7f1467,new964,Wikipedia wildlife,2,2,1,0.1,0,0,1,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_4cbf9a799ff0cef,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_4d2669e0a8b4a1b,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_4d36aa3fe7418be,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_4e5d399cd13dc85,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_4eb4372f6976663,new964,Wikipedia wildlife,2,1,1,10.0,0,0,1,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_4fc54ee1af8a5b5,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+smolvlm2_22b,wild_50357ba829445fa,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_50579f8ce756f9e,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_50a8ef1268554b9,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_52b1afa3d233192,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_5392ac4f358318c,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_54877044bac8fe9,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,wild_54b5c95b55c20bf,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,wild_54bb902eb1f04a1,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_5574be37306e9a8,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_563fe129f497965,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_565ae6749224142,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,wild_5886f74198523d3,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,wild_58de0e4f8a62a3f,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,wild_591355cc97690b2,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,wild_5a1456f52d52c56,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-4,0,0,0,1,1-4,0,0,0,1
+smolvlm2_22b,wild_5a255d6232bc0ef,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,wild_5e497a0f53366f2,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_5e5121168080d70,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_5e6d0f53c81067f,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_5f59dcfade3bd62,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,wild_60f9e0c7faa5187,new964,Wikipedia wildlife,1,1,1,0.1,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_618fa4ca29a6897,new964,Wikipedia wildlife,2,1,1,1.0,0,0,1,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_63e06671ac62ebf,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_65cb2b6a793b344,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_65e729726cc17b2,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_684526f2fb62b5d,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_68df3ca303fe808,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_6a7c3f51eeef395,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,wild_6ac120a0328d636,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_6c34dbbf386bdaf,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,wild_6c547e0236c7d99,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,wild_6c9951bea9d4c29,new964,Wikipedia wildlife,1,1,1,1.0,0,0,1,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_6d16063d33a4a9b,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_6d30c49c90027ef,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_6d654c2d3073bef,new964,Wikipedia wildlife,3,2,1,10.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_6ef06d7c57962fc,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_6f0c77ad5d02955,new964,Wikipedia wildlife,3,2,1,10.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_6f5b933a5b59b82,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,1,1,0,0,0-4,1,1,0,0
+smolvlm2_22b,wild_6fc31517f30b916,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,2-3,0,0,0,1,2-3,0,0,0,1
+smolvlm2_22b,wild_6fdd438e819205f,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_731678808868d19,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_74780d6b5856c2d,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,wild_774b5e1801859f6,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,wild_77e98698fe25554,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_78303895520d97f,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-3,1,1,0,0,2-3,1,1,0,0
+smolvlm2_22b,wild_79d27e0b597c820,new964,Wikipedia wildlife,2,2,1,0.1,1,1,1,1-5,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_79eb3c65b117662,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,wild_7afe179717886f4,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_7d3d0295c23190d,new964,Wikipedia wildlife,1,1,0,0.1,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_7daa89d1d08ab6a,new964,Wikipedia wildlife,4,4,1,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,wild_7e5625b1e1e30bf,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_7e86a69b4994710,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_7e8e72b991abfcf,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_7eb6dc2c8fd51e1,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,wild_7ee2872ec548af7,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,wild_7fd01d478b098c8,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,0-5,1,1,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_8008d3bb0be82dc,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_8022d85b17cbf36,new964,Wikipedia wildlife,1,1,0,0.1,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,wild_80ba9a5bf6cd4ff,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,wild_80ed6990b772dbf,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_81767f883c5653b,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,wild_84c8163f3297e5d,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,wild_84fb5c04e1fecab,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,wild_851a3d673c17161,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-4,1,1,0,0,1-4,1,1,0,0
+smolvlm2_22b,wild_88510ce5727ea49,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_88c298e171f0c38,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,0-5,1,0,0,0,2-5,0,0,0,1
+smolvlm2_22b,wild_8a622e5ffde8f99,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-5,1,1,0,0,2-5,1,1,0,0
+smolvlm2_22b,wild_8ae222fd4aabcff,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,1,0,0,3-4,1,1,0,0
+smolvlm2_22b,wild_8ba124458e83dad,new964,Wikipedia wildlife,1,1,0,0.01,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_8c93c8b767da76b,new964,Wikipedia wildlife,3,1,1,10.0,0,0,0,1-4,0,0,0,1,1-4,0,0,0,1
+smolvlm2_22b,wild_8eb55d76bd912e7,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_8ebd2bda5a5279d,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,0-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_8f3a9495ebd3153,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_8f88b822665d734,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_902fe82d5dfa684,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_93475d8bd44aa13,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_93b76ee773623cd,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_9585cec109137dd,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,3-4,0,0,0,0,3-4,0,0,0,0
+smolvlm2_22b,wild_95d40cbe11b69c1,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,wild_96899f512a21002,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_99323f5a539b03b,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_9abf2d2a0793f63,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-2,0,0,0,1,0-2,0,0,0,1
+smolvlm2_22b,wild_9b41ed40a1f0139,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_9ccc7e5a825fe87,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_9dbde6f19b44748,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,wild_9debe310d7b17a2,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,wild_9e512ebf3f21960,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_9ebd5007f3e0e18,new964,Wikipedia wildlife,1,1,1,1.0,0,0,1,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,wild_9ef0a955e697688,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,wild_9f41bfe2f55fb40,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,1-2,0,0,0,0,1-2,0,0,0,0
+smolvlm2_22b,wild_9f530eee696c9d0,new964,Wikipedia wildlife,3,1,1,0.01,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_a14340260c3a8a6,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_a157b84791338ce,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_a2639e0a0291ad7,new964,Wikipedia wildlife,4,4,1,0.01,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,wild_a30eefd7db0c7b8,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_a3bb25c1849fc9c,new964,Wikipedia wildlife,1,1,1,1.0,0,0,1,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_a3db72ee69ce2d4,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_a3fed3c6c7c569d,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_a405647fc804df3,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_a488176b610fad7,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_a4a6127d0989810,new964,Wikipedia wildlife,2,2,1,1.0,1,1,0,1-4,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_a4b89a792aa69fa,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,1-4,0,0,0,1,1-4,0,0,0,1
+smolvlm2_22b,wild_a7036eca78b8fdd,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_a82f06307b7c5bd,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,0-4,1,0,0,0,0-4,1,0,0,0
+smolvlm2_22b,wild_a8439d99ce8dad7,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_a8de5c6fb30bcb2,new964,Wikipedia wildlife,2,2,1,1.0,0,0,1,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,wild_a90b3f70164adf1,new964,Wikipedia wildlife,2,2,1,0.1,1,0,1,1-5,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_a9a3dab125e301a,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_aa829fa5d3f3be9,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_ab073dc0938eeaf,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_ab31709cc959220,new964,Wikipedia wildlife,2,2,0,10.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,wild_ab325b3c30ea184,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_ab782b98ac496f3,new964,Wikipedia wildlife,1,1,0,1.0,0,0,0,4-5,0,0,0,0,4-5,0,0,0,0
+smolvlm2_22b,wild_ac4ba1a082f5e0d,new964,Wikipedia wildlife,3,1,1,0.1,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,wild_ad83ca1bc5517c3,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_adf901638557a86,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,1-5,1,0,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_aead0369b2070c3,new964,Wikipedia wildlife,1,1,1,10.0,0,0,0,4-5,0,0,0,1,4-5,0,0,0,1
+smolvlm2_22b,wild_b0699a44b5e2e1c,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,wild_b196c27c9404616,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_b267bae07fcda52,new964,Wikipedia wildlife,1,1,1,10.0,0,0,1,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_b36c5cc715e35a9,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_b507177c301742f,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_b621fccc75c8809,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,wild_b6e7e8cd02554ff,new964,Wikipedia wildlife,1,1,1,0.1,0,0,1,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_b786d3c2c206c2d,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,wild_b7ab1422bbeff3b,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_bac1ad45dcde10c,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_bc02d5ff38564c0,new964,Wikipedia wildlife,3,2,1,1.0,1,1,0,2-3,1,0,0,0,2-4,0,0,1,1
+smolvlm2_22b,wild_bf4f7679af4da57,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_bf7f000df32a899,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_c0ad05a4306f57e,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_c103bfdd3032222,new964,Wikipedia wildlife,1,1,1,0.1,0,0,1,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_c16099b5e04f2a2,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,wild_c2644a9f790375f,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_c34ef2a136c0ea4,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_c3581c7b5b430f1,new964,Wikipedia wildlife,3,3,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_c41635a6b9c2964,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-5,1,1,0,0,1-5,1,1,0,0
+smolvlm2_22b,wild_c46beb9f3b5f4a5,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_c480b4e503da1d3,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_c54c720f6ca2cfd,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_c69ddc96189de6c,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_c720ac49b24c907,new964,Wikipedia wildlife,3,2,1,10.0,1,1,0,3-5,1,1,0,0,1-5,1,0,0,0
+smolvlm2_22b,wild_c7e38c64d640776,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_c7f242bd0517ae4,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_c7fa8ee00d7aa03,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_c9041e4927385d4,new964,Wikipedia wildlife,1,1,1,10.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_c986b0388a22c9d,new964,Wikipedia wildlife,1,1,1,10.0,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,wild_c9a2a91a2fb8424,new964,Wikipedia wildlife,2,2,1,1.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_ca542d2492a3ab1,new964,Wikipedia wildlife,2,2,0,1.0,1,1,0,2-3,1,0,0,0,1-3,0,0,0,1
+smolvlm2_22b,wild_cba05b10a463e3a,new964,Wikipedia wildlife,2,2,0,1.0,0,0,1,1-5,0,0,0,0,1-5,0,0,0,0
+smolvlm2_22b,wild_cbf3376c5329d2a,new964,Wikipedia wildlife,3,3,1,0.1,0,0,0,0-2,1,1,0,0,0-2,1,1,0,0
+smolvlm2_22b,wild_cc080090664da2d,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_cc1d7dc6364d957,new964,Wikipedia wildlife,2,2,1,0.01,0,0,1,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_cc752e0fabc0a6c,new964,Wikipedia wildlife,2,1,1,10.0,0,0,1,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_cc9d6773ab29591,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_ccd8ed851601f83,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_cde13fc0ef3a243,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_ce940615f8857f2,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,0-3,1,0,0,0,0-3,1,0,0,0
+smolvlm2_22b,wild_cf7a9d667f74e95,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,0-5,0,0,1,1,0-5,0,0,1,1
+smolvlm2_22b,wild_d0ac7717067a7a6,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_d0ac9f10c71f051,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_d4907c2adbc6fdd,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-3,0,0,0,1,0-3,0,0,0,1
+smolvlm2_22b,wild_d5a893aec669b42,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,2-4,0,0,0,0,2-4,0,0,0,0
+smolvlm2_22b,wild_d6eb253ac44edd0,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,2-4,0,0,0,1,2-4,0,0,0,1
+smolvlm2_22b,wild_d79e5109d8e5d34,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-3,0,0,1,1,0-3,0,0,1,1
+smolvlm2_22b,wild_d887dc6e3dff0e6,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_dad523a9905ee60,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_dbc3ec789603ce7,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_dc778ad9fc6d22e,new964,Wikipedia wildlife,2,2,0,0.1,0,0,0,3-5,0,0,0,0,3-5,0,0,0,0
+smolvlm2_22b,wild_debf550ab6c8b3b,new964,Wikipedia wildlife,3,3,0,1.0,0,0,0,1-4,0,0,0,0,1-4,0,0,0,0
+smolvlm2_22b,wild_df47458c7b5dd07,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_dfbbb9987e49e93,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_e1b1a5e1f96ebd4,new964,Wikipedia wildlife,2,2,1,10.0,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,wild_e39a6ea457796d2,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_e3c86ae79b8c3af,new964,Wikipedia wildlife,1,1,1,1.0,0,0,1,2-5,0,0,0,1,2-5,0,0,0,1
+smolvlm2_22b,wild_e518b4bbb60d624,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_e5daba4fb823367,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,1-5,0,0,1,1,1-5,0,0,1,1
+smolvlm2_22b,wild_e81bb3d6c5d8a4c,new964,Wikipedia wildlife,1,1,1,1.0,0,0,1,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_e8480032cda74dd,new964,Wikipedia wildlife,2,2,0,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_e89d1aed6c53eab,new964,Wikipedia wildlife,1,1,0,0.1,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_e99977ab57eff88,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_ea5c01215d177d0,new964,Wikipedia wildlife,2,2,0,0.01,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_ea9f4c3fb864f0f,new964,Wikipedia wildlife,1,1,1,0.1,0,0,1,2-3,1,0,0,0,2-3,1,0,0,0
+smolvlm2_22b,wild_eac75de485e92ca,new964,Wikipedia wildlife,1,1,1,0.1,0,0,0,0-5,1,1,0,0,0-5,1,1,0,0
+smolvlm2_22b,wild_ec4debdad69fcff,new964,Wikipedia wildlife,2,2,1,0.1,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_ed9dd11dcb5aed3,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,0-3,1,1,0,0,0-3,1,1,0,0
+smolvlm2_22b,wild_edfbc5809f313b7,new964,Wikipedia wildlife,1,1,1,1.0,0,0,0,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_eee9471a2c24c90,new964,Wikipedia wildlife,2,2,1,0.01,0,0,0,1-3,1,0,0,0,1-3,1,0,0,0
+smolvlm2_22b,wild_eef97387df79c4a,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,0,0,0,1,0-4,0,0,0,1
+smolvlm2_22b,wild_ef2316a419b619a,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_efd71b362d9abab,new964,Wikipedia wildlife,3,2,1,1.0,1,0,0,3-5,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_f01bd38f38062a2,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_f0576c5db5f6d08,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,3-5,0,0,0,1,3-5,0,0,0,1
+smolvlm2_22b,wild_f0c58dc7c2041a1,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_f0ce153bf5848ad,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-3,0,0,0,1,2-3,0,0,0,1
+smolvlm2_22b,wild_f130ee89519a9fa,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,2-4,1,0,0,0,2-4,1,0,0,0
+smolvlm2_22b,wild_f22e89f40cc7e58,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,3-4,1,0,0,0,3-4,1,0,0,0
+smolvlm2_22b,wild_f27e8aaf6806f68,new964,Wikipedia wildlife,2,1,1,0.01,0,0,0,0-2,1,0,0,0,0-2,1,0,0,0
+smolvlm2_22b,wild_f30b7113997e20d,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_f4e82af3adedba4,new964,Wikipedia wildlife,4,4,1,0.1,1,1,0,0-4,0,0,0,1,4-5,1,0,0,0
+smolvlm2_22b,wild_f51f3ef023b764e,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,1-3,0,0,0,0,1-3,0,0,0,0
+smolvlm2_22b,wild_f56ded2cb12f543,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,2-5,1,0,0,0,2-5,1,0,0,0
+smolvlm2_22b,wild_f59085b09f469fd,new964,Wikipedia wildlife,2,2,1,0.01,1,1,0,1-2,1,0,0,0,2-3,0,0,0,1
+smolvlm2_22b,wild_f6040dbbd3d9661,new964,Wikipedia wildlife,2,1,1,10.0,0,0,1,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_f62a20cf06c3822,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,0,0,1,1,0-4,0,0,1,1
+smolvlm2_22b,wild_f78935f0935a8a7,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,1-4,1,0,0,0,1-4,1,0,0,0
+smolvlm2_22b,wild_f965be206832150,new964,Wikipedia wildlife,3,1,1,1.0,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0
+smolvlm2_22b,wild_f9990c72cbc6a55,new964,Wikipedia wildlife,1,1,0,0.1,0,0,0,0-5,0,0,0,0,0-5,0,0,0,0
+smolvlm2_22b,wild_fa339b9ca16f16b,new964,Wikipedia wildlife,2,1,1,0.1,0,0,0,0-1,1,0,0,0,0-1,1,0,0,0
+smolvlm2_22b,wild_fb17806432f4ae7,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,4-5,1,0,0,0,4-5,1,0,0,0
+smolvlm2_22b,wild_fc20207bfb890a8,new964,Wikipedia wildlife,2,2,1,0.1,0,0,0,0-4,0,0,0,1,0-4,0,0,0,1
+smolvlm2_22b,wild_fcaaf5dba81295a,new964,Wikipedia wildlife,1,1,1,0.01,0,0,0,3-5,1,1,0,0,3-5,1,1,0,0
+smolvlm2_22b,wild_fcbc697d22eabe6,new964,Wikipedia wildlife,3,2,1,1.0,0,0,0,0-5,1,0,0,0,0-5,1,0,0,0
+smolvlm2_22b,wild_fccf88fb7c12251,new964,Wikipedia wildlife,2,2,1,1.0,0,0,0,1-4,0,0,0,1,1-4,0,0,0,1
+smolvlm2_22b,wild_fcf44e97e41e0b5,new964,Wikipedia wildlife,3,3,1,1.0,0,0,0,1-5,0,0,0,1,1-5,0,0,0,1
+smolvlm2_22b,wild_fd2ddd8256dfa58,new964,Wikipedia wildlife,2,1,1,10.0,0,0,0,3-4,0,0,0,1,3-4,0,0,0,1
+smolvlm2_22b,wild_fd830ab16a5c401,new964,Wikipedia wildlife,2,1,1,1.0,0,0,0,1-2,1,0,0,0,1-2,1,0,0,0
+smolvlm2_22b,wild_ffcff4bc6dfe603,new964,Wikipedia wildlife,2,2,1,1.0,0,0,1,3-5,1,0,0,0,3-5,1,0,0,0
+smolvlm2_22b,wild_fff10bcdbf0b042,new964,Wikipedia wildlife,2,2,0,0.01,0,0,0,2-5,0,0,0,0,2-5,0,0,0,0

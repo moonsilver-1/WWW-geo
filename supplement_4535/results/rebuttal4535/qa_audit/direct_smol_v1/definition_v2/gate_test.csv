@@ -1,0 +1,5 @@
+method,control,n,hits,control_hits,wins,losses,gain_pp,lo,hi,em,control_em,stops,control_stops
+form_pair,form_linear,264,257,255,2,0,0.758,0.0,1.894,255,253,6,8
+form_pair,form_pair_2,264,257,255,2,0,0.758,0.0,1.894,255,253,6,0
+form_pair,form_linear_2,264,257,254,3,0,1.136,0.0,2.652,255,252,6,0
+form_pair,contextciteRef_2,264,257,244,14,1,4.924,2.273,7.955,255,244,6,0

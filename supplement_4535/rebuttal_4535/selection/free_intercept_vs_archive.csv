@@ -1,0 +1,10 @@
+reader,runs,different_alpha,different_accuracy,different_nmse
+qwen3b,720,485,322,720
+internvl3-2b,720,555,340,720
+qwen3vl8b,720,0,0,0
+internvl35_8b,720,0,0,0
+smolvlm2_22b,720,0,0,0
+pixtral12b,720,0,0,0
+phi4vision15b,720,0,0,0
+qwen3vl8b_multisite,1440,0,0,0
+smolvlm2_22b_multisite,1440,0,0,0

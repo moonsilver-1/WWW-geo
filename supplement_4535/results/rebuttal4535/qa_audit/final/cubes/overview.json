@@ -1,0 +1,93 @@
+{
+  "sources": [
+    {
+      "file": "results/final/cubes.jsonl",
+      "sha256": "f00ee05f1887b079f6d56d1f9f8a09c0138c05984459497cbe7c115197c2350c",
+      "rows": 1928,
+      "duplicates": 0,
+      "ignored_tail_line": null
+    }
+  ],
+  "scripts_sha256": {
+    "aggregate_cubes.py": "be76a552a535bf736c4d75b924be814beb1bf887425b293ab4c285473800b85d",
+    "selectors_qa.py": "60ae7c00f9caadf176b9643542dcf398d352b56318e9653d57650d7d78028cbe"
+  },
+  "numpy_version": "2.2.6",
+  "files": {
+    "page.csv": 69408,
+    "page_contrasts.csv": 57840,
+    "cohort.csv": 72,
+    "cohort_contrasts.csv": 60,
+    "group.csv": 360,
+    "group_contrasts.csv": 300
+  },
+  "manifests": [],
+  "coverage": [],
+  "allow_partial": false,
+  "n_model_cohort_pages": 1928,
+  "n_unique_score_cubes": 1928,
+  "n_cache_hits": 0,
+  "n_cache_misses": 1928,
+  "spans": {
+    "whole": "n_response_tokens",
+    "reference": "n_reference_tokens"
+  },
+  "methods": [
+    "contextcite",
+    "additive",
+    "pairwise",
+    "kernelshap",
+    "random",
+    "affine"
+  ],
+  "budgets": [
+    16,
+    32,
+    48
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "bootstrap": {
+    "algorithm": "paired-page percentile",
+    "replicates": 20000,
+    "seed": 20261008,
+    "confidence": 0.95,
+    "pointwise": true,
+    "min_defined_pages": 2
+  },
+  "n_fully_undefined_page_span_budgets": 0,
+  "n_partly_undefined_page_span_budgets": 0,
+  "definitions": {
+    "unit": "Equal-weight pages after averaging defined splits per page. Models and cohorts stay separate.",
+    "selection_accuracy": "Held-out positive best removal effect with at least two units present. Fractional ties.",
+    "normalized_regret": "Best minus selected half-effect divided by full-cube support standard deviation.",
+    "gain_pp": "100 times the paired page mean accuracy difference, method minus baseline.",
+    "regret_reduction": "Paired page mean normalized regret difference, baseline minus method.",
+    "defined_fraction": "Fraction of splits with at least one eligible held-out state. Counts include repeated splits.",
+    "prediction_nmse": "All held-out states. Defined independently for support variance above 1e-12. Random has no prediction.",
+    "top2_support": "Mean retained support of tied highest-scoring pairs relative to empty, in support SD units.",
+    "random": "Exact expectation over present units and over present pairs. No support queries used for ranking.",
+    "ridge": "Training-only 4-fold validation. Both additive and pairwise fits leave the intercept unpenalized.",
+    "intervals": "Columns ending _lo and _hi are pointwise 95% limits. Empty cells are undefined."
+  }
+}

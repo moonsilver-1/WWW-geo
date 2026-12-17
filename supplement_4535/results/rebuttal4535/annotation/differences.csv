@@ -1,0 +1,6 @@
+id,page,question,A,B,discussed
+2e4d24cfaa45f6c6,hubble_potw1822a,Which constellation is listed for the Hubble image “A green cosmic arc”?,EV-6,"EV-2,EV-6",False
+78a08bd28d512f2c,wild_3d17c18a631ce4f,What is the scientific binomial of the Eurasian magpie according to this page?,redundant,EV-4,False
+818e874859818f8c,cma_107008,Which artist does the Cleveland Museum of Art list for “The Presentation in the Temple”? Give the full name.,redundant,EV-3,False
+b98358cea2bc267a,cma_121273,Which artist does the Cleveland Museum of Art list for “Portrait of Lady Grace Anna Newenham”? Give the full name.,insufficient,"EV-4,EV-6",False
+e07d596351e3af05,cma_92844,Which artist does the Cleveland Museum of Art list for “Blessing of a Yacht on the Belon River”? Give the full name.,EV-6,redundant,False

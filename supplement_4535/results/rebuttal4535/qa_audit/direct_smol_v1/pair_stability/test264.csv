@@ -1,0 +1,8 @@
+method,baseline,n,hit,base_hit,win,loss,gain_pp,lo,hi,em,base_em,pairs,new_decodes
+oracle,form_linear_2,264,262,254,8,0,3.03,1.136,5.303,261,252,1394,431
+form_pair_2,form_linear_2,264,255,254,1,0,0.379,0.0,1.136,253,252,1394,431
+protect_pair,form_linear_2,264,257,254,3,0,1.136,0.0,2.652,255,252,1394,431
+protect_pair,form_pair_2,264,257,255,2,0,0.758,0.0,1.894,255,253,1394,431
+protect_pair,protect_add,264,257,256,1,0,0.379,0.0,1.136,255,254,1394,431
+protect_pair,protect_projected,264,257,256,1,0,0.379,0.0,1.136,255,254,1394,431
+protect_pair,protect_cite,264,257,256,1,0,0.379,0.0,1.136,255,254,1394,431
