@@ -1,0 +1,17 @@
+protocol,model,method,control,metric,pages,pair_hits,cite_hits,full_hits,both_hit,wins,losses,both_miss,gain_pp,lo_pp,hi_pp,mcnemar_p
+citation,qwen3vl8b,pairwise_1,contextcite_1,alias_hit,1000,576,739,978,548,28,191,233,-16.3,-19.1,-13.6,5.112049710529943e-31
+citation,qwen3vl8b,pairwise_1,contextcite_1,em,1000,410,532,371,394,16,138,452,-12.2,-14.5,-9.9,2.110387955035952e-25
+citation,qwen3vl8b,pairwise_2,contextcite_2,alias_hit,1000,572,732,978,543,29,189,239,-16.0,-18.7,-13.4,5.888431660937675e-30
+citation,qwen3vl8b,pairwise_2,contextcite_2,em,1000,359,474,371,289,70,185,456,-11.5,-14.5,-8.5,3.733080755973615e-13
+citation,smolvlm2_22b,pairwise_1,contextcite_1,alias_hit,1000,595,693,839,575,20,118,287,-9.8,-12.0,-7.6,4.178152785938489e-18
+citation,smolvlm2_22b,pairwise_1,contextcite_1,em,1000,22,26,662,20,2,6,972,-0.4,-1.0,0.1,0.2890625
+citation,smolvlm2_22b,pairwise_2,contextcite_2,alias_hit,1000,639,714,839,564,75,150,211,-7.5,-10.4,-4.6,6.433102088708883e-07
+citation,smolvlm2_22b,pairwise_2,contextcite_2,em,1000,146,178,662,92,54,86,768,-3.2,-5.5,-0.9,0.008556547961075784
+citation,internvl3_2b,pairwise_1,contextcite_1,alias_hit,1000,577,625,694,558,19,67,356,-4.8,-6.6,-3.0,1.9409574271727466e-07
+citation,internvl3_2b,pairwise_1,contextcite_1,em,1000,62,76,26,60,2,16,922,-1.4,-2.3,-0.6,0.001312255859375
+citation,internvl3_2b,pairwise_2,contextcite_2,alias_hit,1000,460,458,694,374,86,84,456,0.2,-2.4,2.7,0.9388949735923954
+citation,internvl3_2b,pairwise_2,contextcite_2,em,1000,62,68,26,44,18,24,914,-0.6,-1.9,0.7,0.44079906734259566
+direct,qwen3vl8b,guard_pair,guard_cite,alias_hit,1000,987,986,985,986,1,0,13,0.1,0.0,0.3,1.0
+direct,qwen3vl8b,guard_pair,guard_cite,em,1000,971,970,973,970,1,0,29,0.1,0.0,0.3,1.0
+direct,smolvlm2_22b,guard_pair,guard_cite,alias_hit,1000,975,973,940,972,3,1,24,0.2,-0.2,0.6,0.625
+direct,smolvlm2_22b,guard_pair,guard_cite,em,1000,960,958,935,957,3,1,39,0.2,-0.2,0.6,0.625

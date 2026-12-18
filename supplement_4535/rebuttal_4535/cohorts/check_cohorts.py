@@ -158,6 +158,9 @@ def anchors(model, channel, raw, runs, audit, blocks):
 
 
 def main():
+    # The public replay uses frozen lexical flags without redistributing page text.
+    flag_file = DATA / "official_flags.json"
+    flags = read(flag_file) if flag_file.exists() else None
     dev = read(DATA / "realweb/fetch_summary.json")
     wiki = read(DATA / "realweb_extension/manifest.json")
     original = read(EXPT / "source_anchor_labels.json")["pages"]
@@ -165,7 +168,8 @@ def main():
     assert Counter(p["domain"] for p in dev.values()) == dict(technology=2, health=2, product=2)
     assert Counter(p["domain"] for p in wiki.values()) == dict(technology=4, health=4, product=4)
     for p in wiki:
-        assert digest(DATA / "realweb_extension" / p / "blocks.json") == original[p]["blocks_sha256"]
+        if flags is None:
+            assert digest(DATA / "realweb_extension" / p / "blocks.json") == original[p]["blocks_sha256"]
         wiki[p]["aliases"] = original[p]["answer_groups"]
     manifest = read(FROZEN / "manifest.json")
     assert len(manifest["pages"]) == len(set(p["url"] for p in manifest["pages"])) == 24
@@ -175,10 +179,17 @@ def main():
     blocks = {}
     for p in manifest["pages"]:
         path = FROZEN / p["id"] / "blocks.json"
-        assert digest(path) == p["files"]["blocks.json"]
-        b = blocks[p["id"]] = read(path)
+        if flags is None:
+            assert digest(path) == p["files"]["blocks.json"]
+            b = read(path)
+        else:
+            b = flags[p["id"]]
+            assert b["id"] == p["id"] and b["url"] == p["url"]
+            assert len(b["units"]) == 6 and all(type(u["lexical_answer_match"]) is bool for u in b["units"])
+        blocks[p["id"]] = b
         b["aliases"] = b["answer_alias_groups"]
-        assert all(u["lexical_answer_match"] == contains(u.get("text", ""), b["aliases"]) for u in b["units"])
+        if flags is None:
+            assert all(u["lexical_answer_match"] == contains(u.get("text", ""), b["aliases"]) for u in b["units"])
     audit = read(WEB / "multisite_source_anchor_audit.json")
     assert digest(WEB / "multisite_source_anchor_audit.json") == read(WEB / "multisite_source_anchor_validation.json")["audit_sha256"]
     assert audit["labels_sha256"] == digest(FROZEN / "manifest.json")

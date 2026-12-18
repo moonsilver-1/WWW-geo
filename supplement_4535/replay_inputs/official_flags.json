@@ -1,0 +1,979 @@
+{
+  "apple_airpods_max1": {
+    "id": "apple_airpods_max1",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111858",
+    "question": "How many microphones does AirPods Max 1 have in total?",
+    "statement": "AirPods Max 1 has nine microphones in total.",
+    "answer_alias_groups": [
+      [
+        "nine",
+        "9"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "apple_airpods_pro2": {
+    "id": "apple_airpods_pro2",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111834",
+    "question": "Which headphone chip does AirPods Pro 2 use?",
+    "statement": "AirPods Pro 2 uses the H2 headphone chip.",
+    "answer_alias_groups": [
+      [
+        "H2"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "apple_ipad10": {
+    "id": "apple_ipad10",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111840",
+    "question": "Which chip powers the tenth-generation iPad?",
+    "statement": "The tenth-generation iPad uses the A14 Bionic chip.",
+    "answer_alias_groups": [
+      [
+        "A14 Bionic"
+      ]
+    ],
+    "original_cohort_same_entity": [
+      "rw_ipad10"
+    ],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "apple_iphone14": {
+    "id": "apple_iphone14",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111850",
+    "question": "Which chip powers iPhone 14?",
+    "statement": "iPhone 14 uses the A15 Bionic chip.",
+    "answer_alias_groups": [
+      [
+        "A15 Bionic"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "apple_iphone15": {
+    "id": "apple_iphone15",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111831",
+    "question": "Which chip powers iPhone 15?",
+    "statement": "iPhone 15 uses the A16 Bionic chip.",
+    "answer_alias_groups": [
+      [
+        "A16 Bionic"
+      ]
+    ],
+    "original_cohort_same_entity": [
+      "rw_iphone15"
+    ],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "apple_iphone16": {
+    "id": "apple_iphone16",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/121029",
+    "question": "Which chip powers iPhone 16?",
+    "statement": "iPhone 16 uses the A18 chip.",
+    "answer_alias_groups": [
+      [
+        "A18"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "apple_macbookair_m2": {
+    "id": "apple_macbookair_m2",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111867",
+    "question": "Which chip powers the 2022 MacBook Air described on this page?",
+    "statement": "The 2022 MacBook Air uses the Apple M2 chip.",
+    "answer_alias_groups": [
+      [
+        "M2"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "apple_watch9": {
+    "id": "apple_watch9",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/en-us/111833",
+    "question": "Which chip powers Apple Watch Series 9?",
+    "statement": "Apple Watch Series 9 uses the S9 SiP.",
+    "answer_alias_groups": [
+      [
+        "S9"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "nasa_cassini": {
+    "id": "nasa_cassini",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/cassini/",
+    "question": "Which planet did Cassini orbit?",
+    "statement": "Cassini orbited Saturn.",
+    "answer_alias_groups": [
+      [
+        "Saturn"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 3,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "nasa_curiosity": {
+    "id": "nasa_curiosity",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/msl-curiosity/",
+    "question": "In what year did Curiosity launch?",
+    "statement": "Curiosity launched in 2011.",
+    "answer_alias_groups": [
+      [
+        "2011"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nasa_europa_clipper": {
+    "id": "nasa_europa_clipper",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/europa-clipper/mission-overview/",
+    "question": "On what date did Europa Clipper launch?",
+    "statement": "Europa Clipper launched on October 14, 2024.",
+    "answer_alias_groups": [
+      [
+        "October 14, 2024",
+        "Oct. 14, 2024"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nasa_juno": {
+    "id": "nasa_juno",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/juno/",
+    "question": "On what date did Juno enter orbit around Jupiter?",
+    "statement": "Juno entered orbit around Jupiter on July 4, 2016.",
+    "answer_alias_groups": [
+      [
+        "July 4, 2016"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nasa_new_horizons": {
+    "id": "nasa_new_horizons",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/new-horizons/",
+    "question": "On what date did New Horizons fly by Pluto?",
+    "statement": "New Horizons flew by Pluto on July 14, 2015.",
+    "answer_alias_groups": [
+      [
+        "July 14, 2015"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nasa_perseverance": {
+    "id": "nasa_perseverance",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+    "question": "What kind of ancient life is Perseverance searching for?",
+    "statement": "Perseverance is searching for signs of ancient microbial life.",
+    "answer_alias_groups": [
+      [
+        "microbial life"
+      ]
+    ],
+    "original_cohort_same_entity": [
+      "rw_mars2020"
+    ],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nasa_psyche": {
+    "id": "nasa_psyche",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/psyche/",
+    "question": "On what date did Psyche launch?",
+    "statement": "Psyche launched on October 13, 2023.",
+    "answer_alias_groups": [
+      [
+        "October 13, 2023",
+        "Oct. 13, 2023"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nasa_webb_mirrors": {
+    "id": "nasa_webb_mirrors",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+    "question": "How many segments make up Webb's primary mirror?",
+    "statement": "Webb's primary mirror has 18 segments.",
+    "answer_alias_groups": [
+      [
+        "18"
+      ]
+    ],
+    "original_cohort_same_entity": [
+      "rw_jwst"
+    ],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nih_celiac": {
+    "id": "nih_celiac",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts",
+    "question": "Which part of the digestive tract does celiac disease damage?",
+    "statement": "Celiac disease damages the small intestine.",
+    "answer_alias_groups": [
+      [
+        "small intestine"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "nih_constipation": {
+    "id": "nih_constipation",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/definition-facts",
+    "question": "About how many out of 100 adults have symptoms of constipation?",
+    "statement": "About 16 out of 100 adults have symptoms of constipation.",
+    "answer_alias_groups": [
+      [
+        "16"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nih_diabetes_overview": {
+    "id": "nih_diabetes_overview",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes",
+    "question": "Which organ makes insulin?",
+    "statement": "The pancreas makes insulin.",
+    "answer_alias_groups": [
+      [
+        "pancreas"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [
+      "rw_insulin"
+    ],
+    "units": [
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nih_gallstones": {
+    "id": "nih_gallstones",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/definition-facts",
+    "question": "In which organ do gallstones form?",
+    "statement": "Gallstones form in the gallbladder.",
+    "answer_alias_groups": [
+      [
+        "gallbladder"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "nih_gerd": {
+    "id": "nih_gerd",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/definition-facts",
+    "question": "Where do stomach contents flow back into during gastroesophageal reflux?",
+    "statement": "During gastroesophageal reflux, stomach contents flow back into the esophagus.",
+    "answer_alias_groups": [
+      [
+        "esophagus"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "nih_kidney_nephrons": {
+    "id": "nih_kidney_nephrons",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+    "question": "What are the filtering units of the kidneys called?",
+    "statement": "The filtering units of the kidneys are called nephrons.",
+    "answer_alias_groups": [
+      [
+        "nephrons"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 6,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": false
+      }
+    ]
+  },
+  "nih_lactose": {
+    "id": "nih_lactose",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts",
+    "question": "What sugar is naturally found in milk and milk products?",
+    "statement": "Lactose is a sugar naturally found in milk and milk products.",
+    "answer_alias_groups": [
+      [
+        "lactose"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 6,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": true
+      }
+    ]
+  },
+  "nih_peptic_ulcers": {
+    "id": "nih_peptic_ulcers",
+    "publisher": "NIH/NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/definition-facts",
+    "question": "On the lining of which two organs can peptic ulcers occur?",
+    "statement": "Peptic ulcers can occur on the lining of the stomach or duodenum.",
+    "answer_alias_groups": [
+      [
+        "stomach"
+      ],
+      [
+        "duodenum",
+        "duodenal"
+      ]
+    ],
+    "original_cohort_same_entity": [],
+    "original_cohort_related_topic": [],
+    "units": [
+      {
+        "original_tag": 6,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 1,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 2,
+        "lexical_answer_match": true
+      },
+      {
+        "original_tag": 3,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 5,
+        "lexical_answer_match": false
+      },
+      {
+        "original_tag": 4,
+        "lexical_answer_match": false
+      }
+    ]
+  }
+}
