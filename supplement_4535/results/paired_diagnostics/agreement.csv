@@ -1,0 +1,4 @@
+model,n,strict_equal,equal_after_tag_strip,alias_hit,em
+internvl3_2b,1000,2,35,694,26
+qwen3vl8b,1000,0,342,978,371
+smolvlm2_22b,1000,17,17,839,662

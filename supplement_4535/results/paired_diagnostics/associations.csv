@@ -1,0 +1,17 @@
+model,span,n,predictor,outcome,spearman
+qwen3vl8b,whole,964,order_ge2_energy,additive_error,0.7038567919878761
+qwen3vl8b,whole,964,order_ge2_energy,gain,0.4399852973807677
+qwen3vl8b,whole,964,order2_energy,additive_error,0.6158687421524801
+qwen3vl8b,whole,964,order2_energy,gain,0.5055784156548065
+smolvlm2_22b,whole,964,order_ge2_energy,additive_error,0.5554822664551783
+smolvlm2_22b,whole,964,order_ge2_energy,gain,0.298706990635988
+smolvlm2_22b,whole,964,order2_energy,additive_error,0.49556968716579936
+smolvlm2_22b,whole,964,order2_energy,gain,0.3617834909384191
+qwen3vl8b,reference,964,order_ge2_energy,additive_error,0.6993371731916298
+qwen3vl8b,reference,964,order_ge2_energy,gain,0.47995727988952663
+qwen3vl8b,reference,964,order2_energy,additive_error,0.650461993590711
+qwen3vl8b,reference,964,order2_energy,gain,0.5198872951004954
+smolvlm2_22b,reference,964,order_ge2_energy,additive_error,0.5553201840037683
+smolvlm2_22b,reference,964,order_ge2_energy,gain,0.3020788949031299
+smolvlm2_22b,reference,964,order2_energy,additive_error,0.49580390970333066
+smolvlm2_22b,reference,964,order2_energy,gain,0.36410980268605436
