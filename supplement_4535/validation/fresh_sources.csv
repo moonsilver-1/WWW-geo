@@ -1,0 +1,17 @@
+model,group,subset,n,method,control,acc,base,pp,lo,hi
+qwen3vl8b,fresh,all,200,pair,cc,0.92,0.97,-5.0,-8.0,-2.0
+qwen3vl8b,fresh,all,200,pair_lex,cc_lex,0.965,0.97,-0.5,-1.5,0.0
+qwen3vl8b,fresh,all,200,pair_lex,pair,0.965,0.92,4.5,2.0,7.5
+qwen3vl8b,fresh,all,200,pair_lex,lexical,0.965,0.9241666666666667,4.083333333333334,2.166666666666667,6.166666666666667
+qwen3vl8b,fresh,anchor_present,200,pair,cc,0.92,0.97,-5.0,-8.0,-2.0
+qwen3vl8b,fresh,anchor_present,200,pair_lex,cc_lex,0.965,0.97,-0.5,-1.5,0.0
+qwen3vl8b,fresh,anchor_present,200,pair_lex,pair,0.965,0.92,4.5,2.0,7.5
+qwen3vl8b,fresh,anchor_present,200,pair_lex,lexical,0.965,0.9241666666666667,4.083333333333334,2.166666666666667,6.166666666666667
+smolvlm2_22b,fresh,all,200,pair,cc,0.76,0.81,-5.0,-8.0,-2.0
+smolvlm2_22b,fresh,all,200,pair_lex,cc_lex,0.905,0.915,-1.0,-2.5,0.0
+smolvlm2_22b,fresh,all,200,pair_lex,pair,0.905,0.76,14.499999999999998,10.0,19.5
+smolvlm2_22b,fresh,all,200,pair_lex,lexical,0.905,0.8733333333333334,3.166666666666666,1.25,5.25
+smolvlm2_22b,fresh,anchor_present,200,pair,cc,0.76,0.81,-5.0,-8.0,-2.0
+smolvlm2_22b,fresh,anchor_present,200,pair_lex,cc_lex,0.905,0.915,-1.0,-2.5,0.0
+smolvlm2_22b,fresh,anchor_present,200,pair_lex,pair,0.905,0.76,14.499999999999998,10.0,19.5
+smolvlm2_22b,fresh,anchor_present,200,pair_lex,lexical,0.905,0.8733333333333334,3.166666666666666,1.25,5.25

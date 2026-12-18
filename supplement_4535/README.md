@@ -1,5 +1,7 @@
 # Response-aligned evidence selection — expanded evaluation
 
+**[Validation guide and supporting tables](validation/README.md)** covers the new 200-page evaluation, cross-validated variants, eight-block sensitivity, forced human-state holdouts, source recovery and measured costs. The earlier tables below describe the original protocols.
+
 [实验结果总汇](rebuttal_4535/实验结果总汇.md) · [Human evidence comparison](results/rebuttal4535/annotation/selectors/README_zh.md) · [Budget and capacity checks](rebuttal_4535/selection/README.md)
 
 Run the checks from this directory in Python 3.10+ with NumPy, SciPy and scikit-learn. The checks require no GPU or network access.

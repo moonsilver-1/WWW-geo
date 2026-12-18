@@ -1,0 +1,49 @@
+model,group,n,metric,method,control,hits,base,wins,losses,pp,lo,hi,p
+qwen3vl8b,all,200,alias_hit,cv,cc,193,193,0,0,0.0,0.0,0.0,1
+qwen3vl8b,all,200,alias_hit,cv,full,193,193,0,0,0.0,0.0,0.0,1
+qwen3vl8b,all,200,alias_hit,cv,add,193,192,1,0,0.5,0.0,1.5,1.0
+qwen3vl8b,all,200,alias_hit,retain,cc,192,193,0,1,-0.5,-1.5,0.0,1.0
+qwen3vl8b,all,200,em,cv,cc,193,193,0,0,0.0,0.0,0.0,1
+qwen3vl8b,all,200,em,cv,full,193,193,0,0,0.0,0.0,0.0,1
+qwen3vl8b,all,200,em,cv,add,193,192,1,0,0.5,0.0,1.5,1.0
+qwen3vl8b,all,200,em,retain,cc,192,193,0,1,-0.5,-1.5,0.0,1.0
+qwen3vl8b,Nobel Prize,100,alias_hit,cv,cc,100,100,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Nobel Prize,100,alias_hit,cv,full,100,100,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Nobel Prize,100,alias_hit,cv,add,100,99,1,0,1.0,0.0,3.0,1.0
+qwen3vl8b,Nobel Prize,100,alias_hit,retain,cc,100,100,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Nobel Prize,100,em,cv,cc,100,100,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Nobel Prize,100,em,cv,full,100,100,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Nobel Prize,100,em,cv,add,100,99,1,0,1.0,0.0,3.0,1.0
+qwen3vl8b,Nobel Prize,100,em,retain,cc,100,100,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,alias_hit,cv,cc,93,93,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,alias_hit,cv,full,93,93,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,alias_hit,cv,add,93,93,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,alias_hit,retain,cc,92,93,0,1,-1.0,-3.0,0.0,1.0
+qwen3vl8b,Wikipedia wildlife,100,em,cv,cc,93,93,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,em,cv,full,93,93,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,em,cv,add,93,93,0,0,0.0,0.0,0.0,1
+qwen3vl8b,Wikipedia wildlife,100,em,retain,cc,92,93,0,1,-1.0,-3.0,0.0,1.0
+smolvlm2_22b,all,200,alias_hit,cv,cc,181,178,3,0,1.5,0.0,3.5000000000000004,0.25
+smolvlm2_22b,all,200,alias_hit,cv,full,181,180,1,0,0.5,0.0,1.5,1.0
+smolvlm2_22b,all,200,alias_hit,cv,add,181,178,3,0,1.5,0.0,3.5000000000000004,0.25
+smolvlm2_22b,all,200,alias_hit,retain,cc,181,178,3,0,1.5,0.0,3.5000000000000004,0.25
+smolvlm2_22b,all,200,em,cv,cc,181,178,3,0,1.5,0.0,3.5000000000000004,0.25
+smolvlm2_22b,all,200,em,cv,full,181,180,1,0,0.5,0.0,1.5,1.0
+smolvlm2_22b,all,200,em,cv,add,181,178,3,0,1.5,0.0,3.5000000000000004,0.25
+smolvlm2_22b,all,200,em,retain,cc,181,178,3,0,1.5,0.0,3.5000000000000004,0.25
+smolvlm2_22b,Nobel Prize,100,alias_hit,cv,cc,100,100,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Nobel Prize,100,alias_hit,cv,full,100,99,1,0,1.0,0.0,3.0,1.0
+smolvlm2_22b,Nobel Prize,100,alias_hit,cv,add,100,100,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Nobel Prize,100,alias_hit,retain,cc,100,100,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Nobel Prize,100,em,cv,cc,100,100,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Nobel Prize,100,em,cv,full,100,99,1,0,1.0,0.0,3.0,1.0
+smolvlm2_22b,Nobel Prize,100,em,cv,add,100,100,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Nobel Prize,100,em,retain,cc,100,100,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Wikipedia wildlife,100,alias_hit,cv,cc,81,78,3,0,3.0,0.0,7.000000000000001,0.25
+smolvlm2_22b,Wikipedia wildlife,100,alias_hit,cv,full,81,81,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Wikipedia wildlife,100,alias_hit,cv,add,81,78,3,0,3.0,0.0,7.000000000000001,0.25
+smolvlm2_22b,Wikipedia wildlife,100,alias_hit,retain,cc,81,78,3,0,3.0,0.0,7.000000000000001,0.25
+smolvlm2_22b,Wikipedia wildlife,100,em,cv,cc,81,78,3,0,3.0,0.0,7.000000000000001,0.25
+smolvlm2_22b,Wikipedia wildlife,100,em,cv,full,81,81,0,0,0.0,0.0,0.0,1
+smolvlm2_22b,Wikipedia wildlife,100,em,cv,add,81,78,3,0,3.0,0.0,7.000000000000001,0.25
+smolvlm2_22b,Wikipedia wildlife,100,em,retain,cc,81,78,3,0,3.0,0.0,7.000000000000001,0.25
